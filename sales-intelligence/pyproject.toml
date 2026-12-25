@@ -1,0 +1,11 @@
+[project]
+name = "sales-intelligence"
+version = "0.1.0"
+description = "End-to-end Python Data Analytics project for sales performance, SQL analysis, visualizations, and business insights."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v"

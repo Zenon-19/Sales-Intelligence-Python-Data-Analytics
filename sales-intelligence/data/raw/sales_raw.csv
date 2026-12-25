@@ -1,0 +1,1251 @@
+order_id,order_date,customer_id,customer_name,product,category,region,quantity,unit_price,revenue
+ORD-2023-1001,2023-01-19,CUST-116,Lakeshore Publishing,Archival Binder Pack,Supplies,South,13,36.04,468.52
+ORD-2023-1002,2023-11-21,CUST-101,Northwind Trading Co.,Heavyweight Copy Paper,Supplies,South,15,46.87,703.05
+ORD-2023-1003,2023-04-19,CUST-127,Valley View Farms,Noise-Canceling Headset,Technology,North,3,238.89,716.67
+ORD-2023-1004,2023-02-23,CUST-101,Northwind Trading Co.,Whiteboard Marker Set,Supplies,North,5,23.0,115.0
+ORD-2023-1005,2023-07-16,CUST-104,Cedar Creek Clinics,Smart Conference Cam,Office Equipment,North,2,496.47,992.94
+ORD-2023-1006,2023-08-07,CUST-121,Maple Street Roasters,Mechanical Keyboard,Technology,North,1,156.9,156.9
+ORD-2023-1006,2023-08-07,CUST-121,Maple Street Roasters,Laser Multifunction Printer,Office Equipment,North,4,393.05,1572.2
+ORD-2023-1007,2023-01-20,CUST-118,Silverpine Studio,Modular Bookcase,Furniture,West,5,334.87,1674.35
+ORD-2023-1007,2023-01-20,CUST-118,Silverpine Studio,Archival Binder Pack,Supplies, north ,16,34.76,556.16
+ORD-2023-1008,2023-02-18,CUST-111,Meadowbrook Foods,USB-C Docking Station,Technology,South,3,189.82,569.46
+ORD-2023-1008,2023-02-18,CUST-111,Meadowbrook Foods,Mechanical Keyboard,Technology,South,3,156.81,470.43
+ORD-2023-1009,2023-06-14,CUST-103,Summit Architectural Group,Noise-Canceling Headset,Technology,North,1,237.8,237.8
+ORD-2023-1009,2023-06-14,CUST-103,Summit Architectural Group,USB-C Docking Station,Technology,North,4,184.23,736.92
+ORD-2023-1010,2023-06-27,CUST-111,Meadowbrook Foods,Mechanical Keyboard,Technology,West,3,159.29,477.87
+ORD-2023-1010,2023-06-27,CUST-111,Meadowbrook Foods,Noise-Canceling Headset,Technology,,3,238.91,716.73
+ORD-2023-1011,2023-02-10,CUST-125,Crescent Hospitality,Noise-Canceling Headset,Technology,South,1,250.2,250.2
+ORD-2023-1012,2023-10-03,CUST-103,Summit Architectural Group,Whiteboard Marker Set,Supplies,South,8,21.71,173.68
+ORD-2023-1013,2023-01-29,CUST-101,Northwind Trading Co.,Ergonomic Task Chair,Furniture,West,4,440.79,1763.16
+ORD-2023-1014,2023-12-03,CUST-105,Brightline Media,Mechanical Keyboard,Technology,North,5,152.67,763.35
+ORD-2023-1014,2023-12-03,CUST-105,Brightline Media,Modular Bookcase,Furniture,North,5,343.08,1715.4
+ORD-2023-1015,2023-09-04,CUST-103,Summit Architectural Group,Modular Bookcase,Furniture,West,3,331.58,994.74
+ORD-2023-1016,2023-04-18,CUST-122,Riverbend Interiors,Mechanical Keyboard,Technology,West,2,155.43,310.86
+ORD-2023-1017,2023-12-09,CUST-108,Bluewater Consulting,Paper Shredder Pro,Office Equipment,North,4,179.66,718.64
+ORD-2023-1017,2023-12-09,CUST-108,Bluewater Consulting,Mechanical Keyboard,Technology,North,5,161.75,808.75
+ORD-2023-1018,2023-11-24,CUST-123,Clearview Optics,Laser Multifunction Printer,Office Equipment,North,3,389.87,1169.61
+ORD-2023-1018,2023-11-24,CUST-123,Clearview Optics,Standing Desk Frame,Furniture,North,4,580.0,2320.0
+ORD-2023-1019,2023-07-05,CUST-101,Northwind Trading Co.,Archival Binder Pack,Supplies,West,7,32.89,230.23
+ORD-2023-1020,2023-05-17,CUST-101,Northwind Trading Co.,Archival Binder Pack,Supplies,South,14,34.82,487.48
+ORD-2023-1021,2023-06-29,CUST-110,Keystone Manufacturing,Standing Desk Frame,Furniture,East,1,597.71,597.71
+ORD-2023-1022,2023-04-03,CUST-107,Alder & Sons Hardware,Paper Shredder Pro,Office Equipment,WEST,3,183.84,551.52
+ORD-2023-1023,2023-06-29,CUST-104,Cedar Creek Clinics,"Ultrawide Monitor 34""",Technology,North,4,688.11,2752.44
+ORD-2023-1023,2023-06-29,CUST-104,Cedar Creek Clinics,USB-C Docking Station,Technology,North,1,195.19,195.19
+ORD-2023-1024,2023-10-01,CUST-124,Timberline Outfitters,Whiteboard Marker Set,Supplies,South,6,21.64,129.84
+ORD-2023-1024,2023-10-01,CUST-124,Timberline Outfitters,Laser Multifunction Printer,Office Equipment,South,5,402.79,2013.95
+ORD-2023-1025,2023-02-07,CUST-119,Beacon Financial,Mechanical Keyboard,Technology,North,2,159.81,319.62
+ORD-2023-1026,2023-06-14,CUST-101,Northwind Trading Co.,Mechanical Keyboard,Technology,North,3,157.16,471.48
+ORD-2023-1027,2023-05-30,CUST-129,Evergreen Biotech,Noise-Canceling Headset,Technology,South,3,246.94,740.82
+ORD-2023-1028,2023-10-18,CUST-120,Pacific Coast Freight,Standing Desk Frame,Furniture,West,4,569.02,2276.08
+ORD-2023-1028,2023-10-18,CUST-120,Pacific Coast Freight,Modular Bookcase,Furniture,West,1,341.44,341.44
+ORD-2023-1029,2023-12-03,CUST-101,Northwind Trading Co.,Ergonomic Task Chair,Furniture,West,1,455.11,455.11
+ORD-2023-1030,2023-04-23,CUST-107,Alder & Sons Hardware,Standing Desk Frame,Furniture,North,2,615.6,1231.2
+ORD-2023-1031,2023-06-25,CUST-124,Timberline Outfitters,Smart Conference Cam,Office Equipment,South,3,480.99,1442.97
+ORD-2023-1031,2023-06-25,CUST-124,Timberline Outfitters,Paper Shredder Pro,Office Equipment,,5,170.23,851.15
+ORD-2023-1032,2023-05-18,CUST-105,Brightline Media,"Ultrawide Monitor 34""",Technology,North,5,712.34,3561.7
+ORD-2023-1033,2023-07-17,CUST-110,Keystone Manufacturing,Ergonomic Task Chair,Furniture,North,5,435.43,2177.15
+ORD-2023-1034,2023-12-06,CUST-108,Bluewater Consulting,USB-C Docking Station,Technology,East,4,187.05,748.2
+ORD-2023-1035,2023-07-06,CUST-107,Alder & Sons Hardware,Modular Bookcase,Furniture,South,3,315.27,945.81
+ORD-2023-1036,2023-08-27,CUST-104,Cedar Creek Clinics,Laser Multifunction Printer,Office Equipment,East,5,395.8,1979.0
+ORD-2023-1036,2023-08-27,CUST-104,Cedar Creek Clinics,Smart Conference Cam,Office Equipment,East,3,476.85,1430.55
+ORD-2023-1037,2023-11-19,CUST-103,Summit Architectural Group,Noise-Canceling Headset,Technology,South,5,253.95,1269.75
+ORD-2023-1038,2023-12-26,CUST-105,Brightline Media,"Ultrawide Monitor 34""",Technology,North,5,664.48,3322.4
+ORD-2023-1039,2023-03-23,CUST-112,Ironwood Engineering,Ergonomic Task Chair,Furniture,East,3,471.31,1413.93
+ORD-2023-1040,2023-11-05,CUST-121,Maple Street Roasters,Whiteboard Marker Set,Supplies,West,8,21.94,175.52
+ORD-2023-1040,not-a-date,CUST-121,Maple Street Roasters,Ergonomic Task Chair,Furniture,West,2,443.33,886.66
+ORD-2023-1041,2023-02-26,CUST-106,Redwood Systems,Heavyweight Copy Paper,Supplies,West,13,46.25,601.25
+ORD-2023-1042,2023-04-21,CUST-115,Meridian Health Partners,Mechanical Keyboard,Technology,North,3,162.6,487.8
+ORD-2023-1042,2023-04-21,CUST-115,Meridian Health Partners,Archival Binder Pack,Supplies,North,14,35.73,500.22
+ORD-2023-1043,2023-06-24,CUST-111,Meadowbrook Foods,Heavyweight Copy Paper,Supplies,East,4,46.89,187.56
+ORD-2023-1044,2023-03-20,CUST-102,Harborview Logistics,Laser Multifunction Printer,Office Equipment,West,4,398.69,1594.76
+ORD-2023-1045,2023-01-20,CUST-124,Timberline Outfitters,Archival Binder Pack,Supplies,North,9,35.59,320.31
+ORD-2023-1046,2023-11-19,CUST-104,Cedar Creek Clinics,Heavyweight Copy Paper,Supplies,North,3,46.79,140.37
+ORD-2023-1047,2023-04-22,CUST-122,Riverbend Interiors,Whiteboard Marker Set,Supplies,East,12,,256.8
+ORD-2023-1047,2023-04-22,CUST-122,Riverbend Interiors,Ergonomic Task Chair,Furniture,East,2,470.67,941.34
+ORD-2023-1048,2023-02-24,CUST-104,Cedar Creek Clinics,USB-C Docking Station,Technology,North,2,196.85,393.7
+ORD-2023-1049,2023-11-01,CUST-104,Cedar Creek Clinics,Ergonomic Task Chair,Furniture,West,5,441.51,2207.55
+ORD-2023-1050,2023-12-18,CUST-110,Keystone Manufacturing,USB-C Docking Station,Technology,West,1,191.29,191.29
+ORD-2023-1050,2023-12-18,CUST-110,Keystone Manufacturing,Smart Conference Cam,Office Equipment,West,1,504.91,504.91
+ORD-2023-1051,2023-03-13,CUST-115,Meridian Health Partners,Standing Desk Frame,Furniture,North,1,560.55,560.55
+ORD-2023-1051,2023-03-13,CUST-115,Meridian Health Partners,USB-C Docking Station,Technology,North,4,187.49,749.96
+ORD-2023-1052,2023-04-06,CUST-104,Cedar Creek Clinics,Standing Desk Frame,Furniture,South,1,607.17,607.17
+ORD-2023-1053,2023-03-19,CUST-117,Granite Legal LLP,USB-C Docking Station,Technology,North,5,190.0,950.0
+ORD-2023-1053,2023-03-19,CUST-117,Granite Legal LLP,Conference Table 8ft,Furniture,North,4,866.32,3465.28
+ORD-2023-1054,2023-11-21,CUST-105,Brightline Media,Mechanical Keyboard,Technology,South,4,159.38,637.52
+ORD-2023-1055,2023-10-05,CUST-107,Alder & Sons Hardware,Heavyweight Copy Paper,technology ,East,5,47.21,236.05
+ORD-2023-1056,2023-12-26,CUST-112,Ironwood Engineering,"Ultrawide Monitor 34""",Technology,North,2,697.85,1395.7
+ORD-2023-1057,2023-01-14,CUST-116,Lakeshore Publishing,Ergonomic Task Chair,Furniture,East,4,446.65,1786.6
+ORD-2023-1058,2023-01-17,CUST-111,Meadowbrook Foods,Ergonomic Task Chair,Furniture,North,3,454.1,1362.3
+ORD-2023-1059,2023-05-01,CUST-129,Evergreen Biotech,Noise-Canceling Headset,Technology,East,4,259.36,1037.44
+ORD-2023-1059,2023-05-01,CUST-129,Evergreen Biotech,Standing Desk Frame,Furniture,East,4,560.86,2243.44
+ORD-2023-1060,2023-11-30,CUST-119,Beacon Financial,Heavyweight Copy Paper,Supplies,North,10,46.93,469.3
+ORD-2023-1061,2023-12-23,CUST-129,Evergreen Biotech,"Ultrawide Monitor 34""",Technology,West,5,675.97,3379.85
+ORD-2023-1062,2023-10-01,CUST-103,Summit Architectural Group,Paper Shredder Pro,Office Equipment,East,2,180.91,361.82
+ORD-2023-1063,2023-09-18,CUST-121,Maple Street Roasters,Smart Conference Cam,Office Equipment,South,4,517.34,2069.36
+ORD-2023-1063,2023-09-18,CUST-121,Maple Street Roasters,Noise-Canceling Headset,Technology,South,4,253.08,1012.32
+ORD-2023-1064,2023-11-07,CUST-106,Redwood Systems,Archival Binder Pack,Supplies,West,5,33.47,167.35
+ORD-2023-1064,2023-11-07,CUST-106,Redwood Systems,Whiteboard Marker Set,Supplies,West,2,21.78,43.56
+ORD-2023-1065,2023-10-14,CUST-103,Summit Architectural Group,Heavyweight Copy Paper,Supplies,East,12,44.89,538.68
+ORD-2023-1066,2023-12-19,CUST-117,Granite Legal LLP,"Ultrawide Monitor 34""",Technology,East,3,677.85,2033.55
+ORD-2023-1066,2023-12-19,CUST-117,Granite Legal LLP,Mechanical Keyboard,Technology,,3,152.83,458.49
+ORD-2023-1067,2023-01-18,CUST-106,Redwood Systems,Archival Binder Pack,Supplies,North,15,34.41,516.15
+ORD-2023-1067,2023-01-18,CUST-106,Redwood Systems,Conference Table 8ft,Furniture,North,1,890.82,890.82
+ORD-2023-1068,2023-02-10,CUST-103,Summit Architectural Group,Archival Binder Pack,Supplies,South,4,34.03,136.12
+ORD-2023-1068,2023-02-10,CUST-103,Summit Architectural Group,Laser Multifunction Printer,Office Equipment,South,4,405.02,1620.08
+ORD-2023-1069,2023-12-07,CUST-108,Bluewater Consulting,Mechanical Keyboard,Technology,North,5,164.23,821.15
+ORD-2023-1069,2023-12-07,CUST-108,Bluewater Consulting,Heavyweight Copy Paper,Supplies,North,7,47.44,332.08
+ORD-2023-1070,2023-10-25,CUST-122,Riverbend Interiors,Smart Conference Cam,Office Equipment,North,4,491.72,1966.88
+ORD-2023-1071,2023-09-02,CUST-104,Cedar Creek Clinics,Heavyweight Copy Paper,Supplies,North,-2,45.0,-318.0
+ORD-2023-1072,2023-03-14,CUST-106,Redwood Systems,Archival Binder Pack,Supplies,West,4,33.77,135.08
+ORD-2023-1072,2023-03-14,CUST-106,Redwood Systems,Standing Desk Frame,Furniture,West,3,613.31,1839.93
+ORD-2023-1073,2023-08-28,CUST-111,Meadowbrook Foods,Archival Binder Pack,Supplies,North,7,34.01,238.07
+ORD-2023-1074,2023-01-30,CUST-112,Ironwood Engineering,"Ultrawide Monitor 34""",Technology,East,1,686.09,686.09
+ORD-2023-1075,2023-10-02,CUST-121,Maple Street Roasters,Heavyweight Copy Paper,Supplies,North,2,44.22,88.44
+ORD-2023-1076,2023-03-15,CUST-103,Summit Architectural Group,Heavyweight Copy Paper,Supplies,South,16,45.65,730.4
+ORD-2023-1077,2023-05-19,CUST-106,Redwood Systems,Heavyweight Copy Paper,Supplies,West,9,47.68,429.12
+ORD-2023-1078,2023-11-30,CUST-108,Bluewater Consulting,Noise-Canceling Headset,Technology,West,1,249.7,249.7
+ORD-2023-1079,2023-04-21,CUST-108,Bluewater Consulting,Mechanical Keyboard,Technology,West,5,157.56,787.8
+ORD-2023-1080,2023-06-28,CUST-129,Evergreen Biotech,Mechanical Keyboard,Technology,South,1,160.09,160.09
+ORD-2023-1080,2023-06-28,CUST-129,Evergreen Biotech,Noise-Canceling Headset,Technology,South,4,247.54,990.16
+ORD-2023-1081,2023-10-09,CUST-110,Keystone Manufacturing,Ergonomic Task Chair,Furniture,South,2,439.77,879.54
+ORD-2023-1081,2023-10-09,CUST-110,Keystone Manufacturing,Noise-Canceling Headset,Technology,South,1,260.23,260.23
+ORD-2023-1082,2023-05-10,CUST-130,Harborline Energy,"Ultrawide Monitor 34""",Technology,West,4,683.52,2734.08
+ORD-2023-1083,2023-09-25,CUST-111,Meadowbrook Foods,Noise-Canceling Headset,Technology,South,2,244.51,489.02
+ORD-2023-1083,2023-09-25,CUST-111,Meadowbrook Foods,Whiteboard Marker Set,Supplies,South,5,21.66,108.3
+ORD-2023-1084,2023-12-21,CUST-119,Beacon Financial,Whiteboard Marker Set,Supplies,East,14,22.84,319.76
+ORD-2023-1085,2023-01-24,CUST-109,Oakridge Academy,Paper Shredder Pro,Office Equipment,North,5,173.38,866.9
+ORD-2023-1086,2023-06-16,CUST-115,Meridian Health Partners,"Ultrawide Monitor 34""",Technology,North,4,707.53,2830.12
+ORD-2023-1087,2023-06-20,CUST-122,Riverbend Interiors,Ergonomic Task Chair,Furniture,West,2,438.54,877.08
+ORD-2023-1087,2023-06-20,CUST-122,Riverbend Interiors,Laser Multifunction Printer,Office Equipment,West,4,392.76,1571.04
+ORD-2023-1088,2023-03-21,CUST-109,Oakridge Academy,Archival Binder Pack,Supplies,East,13,33.8,439.4
+ORD-2023-1089,2023-11-24,CUST-109,Oakridge Academy,Noise-Canceling Headset,Technology,South,1,249.99,249.99
+ORD-2023-1090,2023-12-21,CUST-109,Oakridge Academy,Paper Shredder Pro,Office Equipment,South,4,173.4,693.6
+ORD-2023-1090,2023-12-21,CUST-109,Oakridge Academy,Ergonomic Task Chair,Furniture,South,2,444.95,889.9
+ORD-2023-1091,2023-12-03,CUST-130,Harborline Energy,"Ultrawide Monitor 34""",Technology,East,5,678.85,3394.25
+ORD-2023-1092,2023-05-17,CUST-104,Cedar Creek Clinics,Standing Desk Frame,Furniture,South,2,562.64,1125.28
+ORD-2023-1092,2023-05-17,CUST-104,Cedar Creek Clinics,Modular Bookcase,Furniture,South,1,342.69,342.69
+ORD-2023-1093,2023-09-02,CUST-128,,Paper Shredder Pro,Office Equipment,North,5,179.78,898.9
+ORD-2023-1094,2023-05-15,CUST-116,Lakeshore Publishing,Standing Desk Frame,Furniture,East,2,597.11,1194.22
+ORD-2023-1095,2023-07-01,CUST-105,Brightline Media,Mechanical Keyboard,Technology,East,2,163.1,326.2
+ORD-2023-1095,2023-07-01,CUST-105,Brightline Media,Noise-Canceling Headset,Technology,East,3,252.84,758.52
+ORD-2023-1096,2023-12-17,CUST-102,Harborview Logistics,Mechanical Keyboard,Technology,North,2,153.54,307.08
+ORD-2023-1097,2023-05-21,CUST-117,Granite Legal LLP,Archival Binder Pack,Supplies,South,6,34.83,208.98
+ORD-2023-1098,2023-08-05,CUST-116,Lakeshore Publishing,Ergonomic Task Chair,Furniture,North,1,457.68,457.68
+ORD-2023-1099,2023-06-07,CUST-117,Granite Legal LLP,USB-C Docking Station,Technology,West,3,192.69,578.07
+ORD-2023-1099,2023-06-07,CUST-117,Granite Legal LLP,Conference Table 8ft,Furniture,West,5,906.35,4531.75
+ORD-2023-1100,2023-03-19,CUST-111,Meadowbrook Foods,Mechanical Keyboard,Technology,West,2,159.29,318.58
+ORD-2023-1101,2023-08-16,CUST-111,Meadowbrook Foods,"Ultrawide Monitor 34""",Technology,East,2,665.91,1331.82
+ORD-2023-1101,2023-08-16,CUST-111,Meadowbrook Foods,Archival Binder Pack,Supplies,East,15,33.48,502.2
+ORD-2023-1102,2023-04-06,CUST-109,Oakridge Academy,Noise-Canceling Headset,Technology,West,5,248.14,1240.7
+ORD-2023-1103,2023-03-02,CUST-101,Northwind Trading Co.,"Ultrawide Monitor 34""",Technology,North,1,686.36,686.36
+ORD-2023-1103,2023-03-02,CUST-101,Northwind Trading Co.,Noise-Canceling Headset,Technology,North,5,257.17,1285.85
+ORD-2023-1104,2023-11-23,CUST-110,Keystone Manufacturing,Heavyweight Copy Paper,Supplies,South,16,47.02,752.32
+ORD-2023-1105,2023-05-25,CUST-106,Redwood Systems,"Ultrawide Monitor 34""",FURNITURE,East,1,706.04,706.04
+ORD-2023-1105,2023-05-25,CUST-106,Redwood Systems,Heavyweight Copy Paper,Supplies,East,8,48.24,385.92
+ORD-2023-1106,2023-07-12,CUST-103,Summit Architectural Group,Ergonomic Task Chair,Furniture,South,2,471.44,942.88
+ORD-2023-1107,2023-06-06,CUST-102,Harborview Logistics,Mechanical Keyboard,Technology,West,3,158.02,474.06
+ORD-2023-1108,2023-10-14,CUST-106,Redwood Systems,Smart Conference Cam,Office Equipment,South,4,519.98,2079.92
+ORD-2023-1109,2023-02-10,CUST-101,Northwind Trading Co.,Heavyweight Copy Paper,Supplies,North,14,47.47,664.58
+ORD-2023-1109,2023-02-10,CUST-101,Northwind Trading Co.,Mechanical Keyboard,Technology,North,1,157.65,157.65
+ORD-2023-1110,2023-04-05,CUST-104,Cedar Creek Clinics,"Ultrawide Monitor 34""",Technology,North,1,661.78,661.78
+ORD-2023-1111,2023-11-25,CUST-110,Keystone Manufacturing,USB-C Docking Station,Technology,South,4,185.86,743.44
+ORD-2023-1112,2023-06-17,CUST-105,Brightline Media,Mechanical Keyboard,Technology,West,2,151.07,302.14
+ORD-2023-1112,2023-06-17,CUST-105,Brightline Media,USB-C Docking Station,Technology,West,3,196.01,588.03
+ORD-2023-1113,2023-05-24,CUST-106,Redwood Systems,Heavyweight Copy Paper,Supplies,South,16,47.2,755.2
+ORD-2023-1114,2023-08-17,CUST-110,Keystone Manufacturing,Ergonomic Task Chair,Furniture,East,5,469.56,2347.8
+ORD-2023-1115,2023-08-14,CUST-107,Alder & Sons Hardware,Heavyweight Copy Paper,Supplies,North,3,47.54,142.62
+ORD-2023-1116,2023-12-27,CUST-101,Northwind Trading Co.,Ergonomic Task Chair,Furniture,North,5,447.71,2238.55
+ORD-2023-1117,2023-11-20,CUST-104,Cedar Creek Clinics,"Ultrawide Monitor 34""",Technology,South,2,699.23,1398.46
+ORD-2023-1117,2023-11-20,CUST-104,Cedar Creek Clinics,Noise-Canceling Headset,Technology,South,3,247.14,741.42
+ORD-2023-1118,2023-05-10,CUST-106,Redwood Systems,Conference Table 8ft,Furniture,South,3,865.33,2595.99
+ORD-2023-1119,2023-12-02,CUST-106,Redwood Systems,Mechanical Keyboard,Technology,West,5,163.16,815.8
+ORD-2023-1120,2023-11-16,CUST-108,Bluewater Consulting,Heavyweight Copy Paper,Supplies,North,14,45.91,642.74
+ORD-2023-1121,2023-02-06,CUST-108,Bluewater Consulting,USB-C Docking Station,Technology,North,3,181.26,543.78
+ORD-2023-1122,2023-02-15,CUST-112,Ironwood Engineering,USB-C Docking Station,Technology,East,5,195.01,975.05
+ORD-2023-1122,2023-02-15,CUST-112,Ironwood Engineering,Smart Conference Cam,Office Equipment,East,5,488.24,2441.2
+ORD-2023-1123,2023-10-21,CUST-113,Solstice Design Lab,Ergonomic Task Chair,Furniture,West,5,450.69,2253.45
+ORD-2023-1123,2023-10-21,CUST-113,Solstice Design Lab,Archival Binder Pack,Supplies,West,15,35.79,536.85
+ORD-2023-1124,2023-12-08,CUST-106,Redwood Systems,Standing Desk Frame,Furniture,North,1,598.7,598.7
+ORD-2023-1125,2023-12-06,CUST-109,Oakridge Academy,Standing Desk Frame,Furniture,North,5,596.39,2981.95
+ORD-2023-1125,2023-12-06,CUST-109,Oakridge Academy,Ergonomic Task Chair,Furniture,North,4,427.48,1709.92
+ORD-2023-1126,2023-08-23,CUST-123,Clearview Optics,Smart Conference Cam,Office Equipment,South,5,516.97,2584.85
+ORD-2023-1127,2023-03-27,CUST-117,Granite Legal LLP,Mechanical Keyboard,Technology,South,4,164.36,657.44
+ORD-2023-1128,2023-07-25,CUST-122,Riverbend Interiors,Laser Multifunction Printer,Office Equipment,West,1,388.49,388.49
+ORD-2023-1129,2023-04-14,CUST-126,Westfield Motors,Standing Desk Frame,Furniture,South,3,609.6,1828.8
+ORD-2023-1130,2023-04-13,CUST-113,Solstice Design Lab,Standing Desk Frame,Furniture,West,3,615.66,1846.98
+ORD-2023-1130,2023-04-13,CUST-113,Solstice Design Lab,Mechanical Keyboard,Technology,West,2,,313.62
+ORD-2023-1131,2023-08-31,CUST-109,Oakridge Academy,Noise-Canceling Headset,Technology,West,3,247.54,742.62
+ORD-2023-1132,2023-08-21,CUST-106,Redwood Systems,Archival Binder Pack,Supplies,West,4,36.08,144.32
+ORD-2023-1132,2023-08-21,CUST-106,Redwood Systems,USB-C Docking Station,Technology,West,3,197.92,593.76
+ORD-2023-1133,2023-08-16,CUST-104,Cedar Creek Clinics,Ergonomic Task Chair,Furniture,West,3,447.59,1342.77
+ORD-2023-1134,2023-05-06,CUST-104,Cedar Creek Clinics,Paper Shredder Pro,Office Equipment,North,2,175.51,351.02
+ORD-2023-1134,2023-05-06,CUST-104,Cedar Creek Clinics,Ergonomic Task Chair,Furniture,North,3,437.16,1311.48
+ORD-2023-1135,2023-01-06,CUST-101,Northwind Trading Co.,Whiteboard Marker Set,Supplies,East,3,21.74,65.22
+ORD-2023-1136,2023-08-09,CUST-108,Bluewater Consulting,Mechanical Keyboard,Technology,East,4,159.99,639.96
+ORD-2023-1136,2023-08-09,CUST-108,Bluewater Consulting,USB-C Docking Station,Technology,East,2,189.45,378.9
+ORD-2023-1137,2023-04-28,CUST-109,Oakridge Academy,Smart Conference Cam,Office Equipment,North,2,483.94,967.88
+ORD-2023-1138,2023-06-27,CUST-129,Evergreen Biotech,Standing Desk Frame,Furniture,West,5,586.83,2934.15
+ORD-2023-1139,2023-01-01,CUST-129,Evergreen Biotech,Archival Binder Pack,Supplies,North,2,35.38,70.76
+ORD-2023-1140,2023-03-25,CUST-101,Northwind Trading Co.,Laser Multifunction Printer,Office Equipment,East,4,387.25,1549.0
+ORD-2023-1140,2023-03-25,CUST-101,Northwind Trading Co.,Standing Desk Frame,Furniture,East,2,590.63,1181.26
+ORD-2023-1141,2023-04-27,CUST-110,Keystone Manufacturing,USB-C Docking Station,Technology,East,4,195.44,781.76
+ORD-2023-1141,2023-04-27,CUST-110,Keystone Manufacturing,Laser Multifunction Printer,Office Equipment,East,1,395.73,395.73
+ORD-2023-1142,2023-06-01,CUST-128,Atlas Packaging,Smart Conference Cam,Office Equipment,West,4,491.28,1965.12
+ORD-2023-1143,2023-01-26,CUST-102,Harborview Logistics,Whiteboard Marker Set,Supplies,North,10,22.75,227.5
+ORD-2023-1144,2023-10-26,CUST-118,Silverpine Studio,Modular Bookcase,Furniture,West,5,343.54,1717.7
+ORD-2023-1145,2023-11-06,CUST-110,Keystone Manufacturing,Whiteboard Marker Set,Supplies,South,11,22.44,246.84
+ORD-2023-1145,2023-11-06,CUST-110,Keystone Manufacturing,Archival Binder Pack,Supplies,South,6,33.54,201.24
+ORD-2023-1146,2023-08-10,CUST-104,Cedar Creek Clinics,Whiteboard Marker Set,Supplies,West,14,21.08,295.12
+ORD-2023-1147,2023-10-05,CUST-108,Bluewater Consulting,"Ultrawide Monitor 34""",Technology,North,3,708.83,2126.49
+ORD-2023-1148,2023-01-01,CUST-102,Harborview Logistics,Standing Desk Frame,Furniture,North,4,607.32,2429.28
+ORD-2023-1149,2023-03-31,CUST-118,Silverpine Studio,Standing Desk Frame,Furniture,West,4,571.25,2285.0
+ORD-2023-1150,2023-04-28,CUST-107,Alder & Sons Hardware,Mechanical Keyboard,Technology,South,3,152.99,458.97
+ORD-2023-1150,2023-04-28,CUST-107,Alder & Sons Hardware,Noise-Canceling Headset,Technology,South,1,257.41,257.41
+ORD-2023-1151,2023-11-16,CUST-108,Bluewater Consulting,Smart Conference Cam,Office Equipment,West,5,484.4,2422.0
+ORD-2023-1151,2023-11-16,CUST-108,Bluewater Consulting,Mechanical Keyboard,Technology,West,5,165.94,829.7
+ORD-2023-1152,2023-08-25,CUST-105,Brightline Media,  Mechanical Keyboard  ,Technology,West,2,183.92,367.84
+ORD-2023-1153,2023-06-23,CUST-104,Cedar Creek Clinics,Ergonomic Task Chair,Furniture,North,5,439.92,2199.6
+ORD-2023-1154,2023-07-23,CUST-123,Clearview Optics,USB-C Docking Station,Technology,South,5,196.74,983.7
+ORD-2023-1155,2023-06-05,CUST-126,Westfield Motors,Heavyweight Copy Paper,Supplies,East,10,45.83,458.3
+ORD-2023-1156,2023-11-13,CUST-105,Brightline Media,Mechanical Keyboard,Technology,North,4,159.11,636.44
+ORD-2023-1157,2023-03-22,CUST-128,Atlas Packaging,"Ultrawide Monitor 34""",Technology,North,5,682.92,3414.6
+ORD-2023-1158,2023-12-28,CUST-109,Oakridge Academy,Whiteboard Marker Set,Supplies,West,11,21.0,
+ORD-2023-1158,2023-12-28,CUST-109,Oakridge Academy,Ergonomic Task Chair,Furniture,West,1,434.16,434.16
+ORD-2023-1159,2023-03-16,CUST-107,Alder & Sons Hardware,Heavyweight Copy Paper,Supplies,East,15,45.59,683.85
+ORD-2023-1160,2023-01-27,CUST-111,Meadowbrook Foods,Archival Binder Pack,Supplies,North,16,34.28,548.48
+ORD-2023-1160,2023-01-27,CUST-111,Meadowbrook Foods,Heavyweight Copy Paper,Supplies,North,14,45.72,640.08
+ORD-2023-1161,2023-08-20,CUST-121,Maple Street Roasters,Laser Multifunction Printer,Office Equipment,South,5,389.57,1947.85
+ORD-2023-1161,2023-08-20,CUST-121,Maple Street Roasters,Ergonomic Task Chair,Furniture,South,4,469.85,1879.4
+ORD-2023-1162,2024-13-45,CUST-101,Northwind Trading Co.,"Ultrawide Monitor 34""",Technology,East,3,652.69,1958.07
+ORD-2023-1163,2023-03-02,CUST-104,Cedar Creek Clinics,Whiteboard Marker Set,Supplies,East,6,21.71,130.26
+ORD-2023-1163,2023-03-02,CUST-104,Cedar Creek Clinics,Heavyweight Copy Paper,Supplies,East,11,44.93,494.23
+ORD-2023-1164,2023-08-02,CUST-120,Pacific Coast Freight,Paper Shredder Pro,Office Equipment,East,5,172.52,862.6
+ORD-2023-1165,2023-04-11,CUST-102,Harborview Logistics,Archival Binder Pack,Supplies,North,16,33.89,542.24
+ORD-2023-1166,2023-08-21,CUST-102,Harborview Logistics,Mechanical Keyboard,Technology,East,3,159.31,477.93
+ORD-2023-1167,2023-12-16,CUST-116,Lakeshore Publishing,Noise-Canceling Headset,Technology,South,4,249.08,996.32
+ORD-2023-1168,2023-02-04,CUST-116,Lakeshore Publishing,"Ultrawide Monitor 34""",Technology,West,2,655.83,1311.66
+ORD-2023-1168,2023-02-04,CUST-116,Lakeshore Publishing,Archival Binder Pack,Supplies,West,12,35.39,424.68
+ORD-2023-1169,2023-10-27,CUST-129,Evergreen Biotech,Standing Desk Frame,Furniture,East,4,608.26,2433.04
+ORD-2023-1170,2023-07-11,CUST-113,Solstice Design Lab,Mechanical Keyboard,Technology,West,3,164.14,492.42
+ORD-2023-1171,2023-09-15,CUST-126,Westfield Motors,Whiteboard Marker Set,Supplies,South,14,21.1,295.4
+ORD-2023-1172,2023-01-27,CUST-115,Meridian Health Partners,Modular Bookcase,Furniture,South,4,330.84,1323.36
+ORD-2023-1173,2023-01-20,CUST-125,Crescent Hospitality,Ergonomic Task Chair,Furniture,West,3,427.8,1283.4
+ORD-2023-1174,2023-11-07,CUST-118,Silverpine Studio,Mechanical Keyboard,Technology,North,4,157.24,628.96
+ORD-2023-1174,2023-11-07,CUST-118,Silverpine Studio,Laser Multifunction Printer,Office Equipment,North,2,389.51,779.02
+ORD-2023-1175,2023-11-28,CUST-101,Northwind Trading Co.,Modular Bookcase,Furniture,South,1,344.95,344.95
+ORD-2023-1176,2023-10-13,CUST-101,Northwind Trading Co.,Noise-Canceling Headset,Technology,East,5,245.72,1228.6
+ORD-2023-1176,2023-10-13,CUST-101,Northwind Trading Co.,Mechanical Keyboard,Technology,East,4,164.4,657.6
+ORD-2023-1177,2023-05-05,CUST-116,Lakeshore Publishing,"Ultrawide Monitor 34""",Technology,East,3,699.25,2097.75
+ORD-2023-1178,2023-04-23,CUST-126,Westfield Motors,Mechanical Keyboard,Technology,East,4,163.36,653.44
+ORD-2023-1179,2023-07-27,CUST-103,Summit Architectural Group,USB-C Docking Station,Technology,North,2,180.08,360.16
+ORD-2023-1180,2023-08-02,CUST-127,Valley View Farms,Noise-Canceling Headset,Technology,West,3,251.86,755.58
+ORD-2023-1181,2023-10-03,CUST-119,Beacon Financial,Whiteboard Marker Set,Supplies,North,6,21.42,128.52
+ORD-2023-1181,2023-10-03,CUST-119,Beacon Financial,Modular Bookcase,Furniture,North,1,330.22,330.22
+ORD-2023-1182,2023-08-04,CUST-126,Westfield Motors,Heavyweight Copy Paper,Supplies,North,11,46.99,516.89
+ORD-2023-1183,2023-09-01,CUST-125,Crescent Hospitality,Noise-Canceling Headset,Technology,West,3,257.07,771.21
+ORD-2023-1184,2023-06-01,CUST-109,Oakridge Academy,Archival Binder Pack,Supplies,North,16,33.74,539.84
+ORD-2023-1185,2023-06-23,CUST-106,Redwood Systems,Noise-Canceling Headset,Technology,South,2,244.57,489.14
+ORD-2023-1186,2023-03-10,CUST-102,Harborview Logistics,Smart Conference Cam,Office Equipment,North,1,-120.0,-240.0
+ORD-2023-1187,2023-09-06,CUST-109,Oakridge Academy,"Ultrawide Monitor 34""",Technology,South,3,694.3,2082.9
+ORD-2023-1188,2023-07-08,CUST-127,Valley View Farms,Archival Binder Pack,Supplies,North,15,32.78,491.7
+ORD-2023-1189,2023-10-21,CUST-105,Brightline Media,Paper Shredder Pro,Office Equipment,West,5,187.05,935.25
+ORD-2023-1190,2023-01-07,CUST-104,Cedar Creek Clinics,Heavyweight Copy Paper,Supplies,West,13,45.49,591.37
+ORD-2023-1191,2023-09-19,CUST-107,Alder & Sons Hardware,Modular Bookcase,Furniture,West,5,327.55,1637.75
+ORD-2023-1191,2023-09-19,CUST-107,Alder & Sons Hardware,Whiteboard Marker Set,Supplies,West,8,22.63,181.04
+ORD-2023-1192,2023-02-09,CUST-112,Ironwood Engineering,Ergonomic Task Chair,Furniture,East,5,427.12,2135.6
+ORD-2023-1193,2023-06-30,CUST-104,Cedar Creek Clinics,Heavyweight Copy Paper,Supplies,North,6,44.16,264.96
+ORD-2023-1193,2023-06-30,CUST-104,Cedar Creek Clinics,Mechanical Keyboard,Technology,North,1,154.45,154.45
+ORD-2023-1194,2023-06-01,CUST-102,Harborview Logistics,Ergonomic Task Chair,Furniture,East,2,444.49,888.98
+ORD-2023-1194,2023-06-01,CUST-102,Harborview Logistics,Standing Desk Frame,Furniture,East,4,586.5,2346.0
+ORD-2023-1195,2023-02-19,CUST-105,Brightline Media,Noise-Canceling Headset,Technology,South,3,238.38,715.14
+ORD-2023-1196,2023-07-23,CUST-106,Redwood Systems,Mechanical Keyboard,Technology,south,5,157.85,789.25
+ORD-2023-1197,2023-11-12,CUST-115,Meridian Health Partners,Standing Desk Frame,Furniture,North,5,594.2,2971.0
+ORD-2023-1198,2023-07-22,CUST-101,Northwind Trading Co.,Standing Desk Frame,Furniture,South,3,567.38,1702.14
+ORD-2023-1199,2023-02-08,CUST-114,Cascade Retail Group,Paper Shredder Pro,Office Equipment,East,1,185.77,185.77
+ORD-2023-1200,2023-11-29,CUST-103,Summit Architectural Group,Noise-Canceling Headset,Technology,North,4,244.77,979.08
+ORD-2023-1201,2023-01-27,CUST-105,Brightline Media,"Ultrawide Monitor 34""",Technology,North,5,697.84,3489.2
+ORD-2023-1202,2023-09-03,CUST-116,Lakeshore Publishing,Whiteboard Marker Set,Supplies,East,11,22.08,242.88
+ORD-2023-1202,2023-09-03,CUST-116,Lakeshore Publishing,Heavyweight Copy Paper,Supplies,East,14,47.65,667.1
+ORD-2023-1203,2023-09-05,CUST-110,Keystone Manufacturing,Smart Conference Cam,Office Equipment,West,5,483.23,2416.15
+ORD-2023-1204,2023-08-01,CUST-123,Clearview Optics,Ergonomic Task Chair,Furniture,East,3,463.0,1389.0
+ORD-2023-1205,2023-05-03,CUST-104,Cedar Creek Clinics,Noise-Canceling Headset,Technology,West,3,242.97,728.91
+ORD-2023-1206,2023-03-06,CUST-101,Northwind Trading Co.,Smart Conference Cam,Office Equipment,West,2,523.78,1047.56
+ORD-2023-1207,2023-05-12,CUST-107,Alder & Sons Hardware,Heavyweight Copy Paper,Supplies,East,16,47.68,762.88
+ORD-2023-1208,2023-12-02,CUST-111,Meadowbrook Foods,Whiteboard Marker Set,Supplies,East,11,21.65,238.15
+ORD-2023-1209,2023-01-31,CUST-106,Redwood Systems,Archival Binder Pack,Supplies,East,3,36.2,108.6
+ORD-2023-1209,2023-01-31,CUST-106,Redwood Systems,"Ultrawide Monitor 34""",Technology,East,2,704.09,1408.18
+ORD-2023-1210,2023-04-02,CUST-104,Cedar Creek Clinics,Ergonomic Task Chair,Furniture,North,1,460.78,460.78
+ORD-2023-1211,2023-06-22,CUST-105,Brightline Media,USB-C Docking Station,Technology,East,3,187.28,561.84
+ORD-2023-1212,2023-01-19,CUST-101,Northwind Trading Co.,Laser Multifunction Printer,Office Equipment,East,3,409.75,1229.25
+ORD-2023-1212,2023-01-19,CUST-101,Northwind Trading Co.,Mechanical Keyboard,Technology,East,2,158.78,317.56
+ORD-2023-1213,2023-05-20,CUST-104,Cedar Creek Clinics,USB-C Docking Station,Technology,North,2,198.18,396.36
+ORD-2023-1213,2023-05-20,CUST-104,Cedar Creek Clinics,Laser Multifunction Printer,Office Equipment,North,5,384.96,1924.8
+ORD-2023-1214,2023-04-01,CUST-115,Meridian Health Partners,Paper Shredder Pro,Office Equipment,West,2,185.29,370.58
+ORD-2023-1215,2023-08-05,CUST-105,Brightline Media,Smart Conference Cam,Office Equipment,South,5,517.41,2587.05
+ORD-2023-1216,2023-12-09,CUST-120,Pacific Coast Freight,Ergonomic Task Chair,Furniture,West,5,463.67,2318.35
+ORD-2023-1217,2023-09-22,CUST-102,Harborview Logistics,Mechanical Keyboard,Technology,South,5,162.26,811.3
+ORD-2023-1218,2023-11-01,CUST-120,Pacific Coast Freight,Whiteboard Marker Set,Supplies,South,4,21.74,86.96
+ORD-2023-1219,2023-10-29,CUST-111,Meadowbrook Foods,Paper Shredder Pro,Office Equipment,West,5,177.53,887.65
+ORD-2023-1220,2023-12-09,CUST-101,Northwind Trading Co.,Modular Bookcase,Furniture,East,5,326.03,1630.15
+ORD-2023-1220,2023-12-09,CUST-101,Northwind Trading Co.,Mechanical Keyboard,Technology,East,5,155.55,777.75
+ORD-2023-1221,2023-04-09,CUST-110,Keystone Manufacturing,Heavyweight Copy Paper,Supplies,South,12,47.65,571.8
+ORD-2023-1222,2023-05-08,CUST-125,Crescent Hospitality,Whiteboard Marker Set,Supplies,North,14,22.2,310.8
+ORD-2023-1223,2023-12-25,CUST-107,Alder & Sons Hardware,Noise-Canceling Headset,Technology,West,2,246.48,492.96
+ORD-2023-1223,2023-12-25,CUST-107,Alder & Sons Hardware,"Ultrawide Monitor 34""",Technology,West,3,711.74,2135.22
+ORD-2023-1224,2023-12-30,CUST-128,Atlas Packaging,Standing Desk Frame,Furniture,South,2,575.83,1151.66
+ORD-2023-1225,2023-10-23,CUST-102,Harborview Logistics,Mechanical Keyboard,Technology,North,1,157.43,157.43
+ORD-2023-1225,2023-10-23,CUST-102,,Heavyweight Copy Paper,Supplies,North,2,47.48,94.96
+ORD-2023-1226,2023-02-27,CUST-101,Northwind Trading Co.,Ergonomic Task Chair,Furniture,West,2,428.53,857.06
+ORD-2023-1227,2023-06-08,CUST-107,Alder & Sons Hardware,Paper Shredder Pro,Office Equipment,South,1,178.47,178.47
+ORD-2023-1227,2023-06-08,CUST-107,Alder & Sons Hardware,Mechanical Keyboard,Technology,South,4,166.07,664.28
+ORD-2023-1228,2023-05-11,CUST-102,Harborview Logistics,Archival Binder Pack,Supplies,South,10,35.01,350.1
+ORD-2023-1229,2023-02-28,CUST-107,Alder & Sons Hardware,Archival Binder Pack,Supplies,South,2,35.93,71.86
+ORD-2023-1230,2023-12-14,CUST-101,Northwind Trading Co.,USB-C Docking Station,Technology,West,1,184.9,184.9
+ORD-2023-1231,2023-01-24,CUST-118,Silverpine Studio,Standing Desk Frame, office equipment,West,3,610.2,1830.6
+ORD-2023-1231,2023-01-24,CUST-118,Silverpine Studio,Modular Bookcase,Furniture,West,2,344.82,689.64
+ORD-2023-1232,2023-11-15,CUST-127,Valley View Farms,Laser Multifunction Printer,Office Equipment,West,2,403.68,807.36
+ORD-2023-1233,2023-12-15,CUST-122,Riverbend Interiors,Smart Conference Cam,Office Equipment,North,5,506.33,2531.65
+ORD-2023-1234,2023-12-11,CUST-104,Cedar Creek Clinics,"Ultrawide Monitor 34""",Technology,West,3,674.39,2023.17
+ORD-2023-1235,2023-01-26,CUST-105,Brightline Media,Archival Binder Pack,Supplies,East,10,34.75,347.5
+ORD-2023-1236,2023-06-20,CUST-118,Silverpine Studio,Paper Shredder Pro,Office Equipment,West,4,177.74,710.96
+ORD-2023-1237,2023-10-01,CUST-105,Brightline Media,Ergonomic Task Chair,Furniture,North,4,466.82,1867.28
+ORD-2023-1237,2023-10-01,CUST-105,Brightline Media,Conference Table 8ft,Furniture,North,1,940.2,940.2
+ORD-2023-1238,2023-08-07,CUST-105,Brightline Media,Paper Shredder Pro,Office Equipment,East,1,187.54,187.54
+ORD-2023-1239,2023-07-22,CUST-129,Evergreen Biotech,Standing Desk Frame,Furniture,North,5,612.42,3062.1
+ORD-2023-1239,2023-07-22,CUST-129,Evergreen Biotech,Mechanical Keyboard,Technology,North,3,165.37,496.11
+ORD-2023-1240,2023-10-26,CUST-106,Redwood Systems,"Ultrawide Monitor 34""",Technology,East,3,651.04,1953.12
+ORD-2023-1240,2023-10-26,CUST-106,Redwood Systems,USB-C Docking Station,,East,3,196.85,590.55
+ORD-2023-1241,2023-06-15,CUST-124,Timberline Outfitters,Heavyweight Copy Paper,Supplies,East,6,45.19,271.14
+ORD-2023-1242,2023-06-09,CUST-109,Oakridge Academy,Smart Conference Cam,Office Equipment,South,5,518.37,2591.85
+ORD-2023-1243,2023-02-23,CUST-110,Keystone Manufacturing,Noise-Canceling Headset,Technology,North,1,261.39,261.39
+ORD-2023-1244,2023-11-25,CUST-108,Bluewater Consulting,Whiteboard Marker Set,Supplies,North,7,21.82,152.74
+ORD-2023-1245,2023-08-20,CUST-122,Riverbend Interiors,Archival Binder Pack,Supplies,West,14,33.27,465.78
+ORD-2023-1246,2023-03-22,CUST-122,Riverbend Interiors,Laser Multifunction Printer,Office Equipment,South,5,393.76,1968.8
+ORD-2023-1247,2023-04-05,CUST-104,Cedar Creek Clinics,Mechanical Keyboard,Technology,East,5,152.21,761.05
+ORD-2023-1248,2023-01-20,CUST-103,Summit Architectural Group,Mechanical Keyboard,Technology,South,2,165.17,330.34
+ORD-2023-1249,2023-11-12,CUST-117,Granite Legal LLP,Standing Desk Frame,Furniture,North,3,583.44,1750.32
+ORD-2023-1250,2023-02-09,CUST-114,Cascade Retail Group,Paper Shredder Pro,Office Equipment,North,4,181.33,725.32
+ORD-2023-1251,2023-11-11,CUST-111,Meadowbrook Foods,Conference Table 8ft,Furniture,North,3,869.73,2609.19
+ORD-2023-1252,2023-07-24,CUST-127,Valley View Farms,"Ultrawide Monitor 34""",Technology,North,3,667.63,2002.89
+ORD-2023-1253,2023-11-02,CUST-119,Beacon Financial,Archival Binder Pack,Supplies,East,15,33.44,501.6
+ORD-2023-1253,2023-11-02,CUST-119,Beacon Financial,Ergonomic Task Chair,Furniture,East,5,462.69,2313.45
+ORD-2023-1254,2023-05-01,CUST-109,Oakridge Academy,Heavyweight Copy Paper,Supplies,North,8,46.23,369.84
+ORD-2023-1255,2023-10-14,CUST-105,Brightline Media,Mechanical Keyboard,Technology,East,5,152.71,763.55
+ORD-2023-1256,2023-05-06,CUST-105,Brightline Media,Smart Conference Cam,Office Equipment,North,3,482.63,1447.89
+ORD-2023-1257,2023-11-27,CUST-105,Brightline Media,Conference Table 8ft,Furniture,South,3,859.48,2578.44
+ORD-2023-1258,2023-01-05,CUST-104,Cedar Creek Clinics,"Ultrawide Monitor 34""",Technology,East,2,677.81,1355.62
+ORD-2023-1259,2023-03-20,CUST-102,Harborview Logistics,"Ultrawide Monitor 34""",Technology,East,5,666.21,3331.05
+ORD-2023-1260,2023-10-30,CUST-108,Bluewater Consulting,Heavyweight Copy Paper,Supplies,South,8,46.3,370.4
+ORD-2023-1260,2023-10-30,CUST-108,Bluewater Consulting,Archival Binder Pack,Supplies,South,6,34.41,206.46
+ORD-2023-1261,2023-11-28,CUST-119,Beacon Financial,Whiteboard Marker Set,Supplies,West,13,21.99,285.87
+ORD-2023-1262,2023-12-31,CUST-112,Ironwood Engineering,Archival Binder Pack,Supplies,East,7,33.64,235.48
+ORD-2023-1263,2023-12-14,CUST-120,Pacific Coast Freight,Whiteboard Marker Set,Supplies,North,12,21.28,255.36
+ORD-2023-1263,2023-12-14,CUST-120,Pacific Coast Freight,Mechanical Keyboard,Technology,North,2,154.16,308.32
+ORD-2023-1264,2023-06-21,CUST-120,Pacific Coast Freight,Mechanical Keyboard,Technology,North,4,161.8,647.2
+ORD-2023-1264,2023-06-21,CUST-120,Pacific Coast Freight,Noise-Canceling Headset,Technology,North,2,248.15,496.3
+ORD-2023-1265,2023-05-16,CUST-106,Redwood Systems,Mechanical Keyboard,Technology,North,1,153.83,153.83
+ORD-2023-1266,2023-09-22,CUST-127,Valley View Farms,Heavyweight Copy Paper,Supplies,North,14,46.53,651.42
+ORD-2023-1267,2023-07-04,CUST-115,Meridian Health Partners,Paper Shredder Pro,Office Equipment,North,4,178.83,715.32
+ORD-2023-1267,2023-07-04,CUST-115,Meridian Health Partners,Ergonomic Task Chair,Furniture,North,5,448.25,2241.25
+ORD-2023-1268,2023-11-05,CUST-120,Pacific Coast Freight,Paper Shredder Pro,Office Equipment,West,3,177.41,532.23
+ORD-2023-1269,2023-08-21,CUST-105,Brightline Media,Whiteboard Marker Set,Supplies,West,6,21.72,130.32
+ORD-2023-1269,2023-08-21,CUST-105,Brightline Media,Standing Desk Frame,Furniture,West,3,591.71,1775.13
+ORD-2023-1270,2023-12-13,CUST-119,Beacon Financial,Standing Desk Frame,Furniture,South,2,588.97,1177.94
+ORD-2024-1271,2024-09-08,CUST-110,Keystone Manufacturing,Paper Shredder Pro,Office Equipment,West,3,172.94,518.82
+ORD-2024-1272,2024-05-17,CUST-127,Valley View Farms,Standing Desk Frame,Furniture,East,5,585.09,2925.45
+ORD-2024-1273,2024-07-12,CUST-106,Redwood Systems,Smart Conference Cam,Office Equipment,West,2,482.92,965.84
+ORD-2024-1273,2024-07-12,CUST-106,Redwood Systems,Ergonomic Task Chair,Furniture,West,5,458.98,2294.9
+ORD-2024-1274,2024-03-31,CUST-104,Cedar Creek Clinics,Ergonomic Task Chair,Furniture,West,1,467.17,467.17
+ORD-2024-1275,2024-07-14,CUST-108,Bluewater Consulting,Laser Multifunction Printer,Office Equipment,North,4,392.03,1568.12
+ORD-2024-1275,2024-07-14,CUST-108,Bluewater Consulting,Mechanical Keyboard,Technology,North,2,163.88,327.76
+ORD-2024-1276,2024-06-29,CUST-108,Bluewater Consulting,USB-C Docking Station,Technology,South,5,183.35,916.75
+ORD-2024-1276,2024-06-29,CUST-108,Bluewater Consulting,Archival Binder Pack,Supplies,South,5,34.85,174.25
+ORD-2024-1277,2024-05-28,CUST-126,Westfield Motors,Laser Multifunction Printer,Office Equipment,South,3,386.67,1160.01
+ORD-2024-1278,2024-08-30,CUST-104,Cedar Creek Clinics,Modular Bookcase,Furniture,South,3,333.33,999.99
+ORD-2024-1279,2024-10-22,CUST-122,Riverbend Interiors,Noise-Canceling Headset,Technology,East,4,251.86,1007.44
+ORD-2024-1280,2024-08-03,CUST-119,Beacon Financial,USB-C Docking Station,Technology,North,2,196.18,392.36
+ORD-2024-1281,2024-09-24,CUST-106,Redwood Systems,Heavyweight Copy Paper,Supplies,North,15,44.71,670.65
+ORD-2024-1282,2024-07-26,CUST-127,Valley View Farms,Mechanical Keyboard,Technology,West,4,161.43,645.72
+ORD-2024-1283,2024-04-24,CUST-102,Harborview Logistics,Modular Bookcase,Furniture,North,2,316.02,632.04
+ORD-2024-1284,2024-02-20,CUST-105,Brightline Media,Noise-Canceling Headset,Technology,South,4,259.19,1036.76
+ORD-2024-1285,2024-09-04,CUST-111,Meadowbrook Foods,Paper Shredder Pro,Office Equipment,North,3,186.5,559.5
+ORD-2024-1286,2024-08-11,CUST-102,Harborview Logistics,Noise-Canceling Headset,Technology,East,1,251.06,251.06
+ORD-2024-1287,2024-08-14,CUST-116,Lakeshore Publishing,Paper Shredder Pro,Office Equipment,South,1,175.96,175.96
+ORD-2024-1288,2024-11-30,CUST-112,Ironwood Engineering,"Ultrawide Monitor 34""",Technology,West,1,694.91,694.91
+ORD-2024-1289,2024-10-12,CUST-104,Cedar Creek Clinics,"Ultrawide Monitor 34""",Technology,West,3,704.73,2114.19
+ORD-2024-1289,2024-10-12,CUST-104,Cedar Creek Clinics,Heavyweight Copy Paper,Supplies,West,8,47.33,378.64
+ORD-2024-1290,2024-11-26,CUST-108,Bluewater Consulting,"Ultrawide Monitor 34""",Technology,North,4,676.83,2707.32
+ORD-2024-1290,2024-11-26,CUST-108,Bluewater Consulting,Mechanical Keyboard,Technology,North,3,156.98,470.94
+ORD-2024-1291,2024-12-23,CUST-122,Riverbend Interiors,Standing Desk Frame,Furniture,West,5,612.03,3060.15
+ORD-2024-1291,2024-12-23,CUST-122,Riverbend Interiors,Smart Conference Cam,Office Equipment,West,5,509.32,2546.6
+ORD-2024-1292,2024-07-30,CUST-104,Cedar Creek Clinics,Ergonomic Task Chair,Furniture,North,1,427.46,427.46
+ORD-2024-1292,2024-07-30,CUST-104,Cedar Creek Clinics,Standing Desk Frame,Furniture,North,2,561.44,1122.88
+ORD-2024-1293,2024-04-18,CUST-114,Cascade Retail Group,Ergonomic Task Chair,Furniture,East,4,437.54,1750.16
+ORD-2024-1294,2024-02-10,CUST-103,Summit Architectural Group,Modular Bookcase,Furniture,West,2,336.49,672.98
+ORD-2024-1294,2024-02-10,CUST-103,Summit Architectural Group,Archival Binder Pack,Supplies,West,16,34.19,547.04
+ORD-2024-1295,2024-10-02,CUST-108,Bluewater Consulting,Noise-Canceling Headset,Technology,North,5,255.51,1277.55
+ORD-2024-1296,2024-12-22,CUST-105,Brightline Media,Standing Desk Frame,Furniture,North,3,601.64,1804.92
+ORD-2024-1297,2024-11-09,CUST-108,Bluewater Consulting,Archival Binder Pack,Supplies,East,8,35.05,280.4
+ORD-2024-1298,2024-04-29,CUST-105,Brightline Media,Laser Multifunction Printer,Office Equipment,North,5,386.05,1930.25
+ORD-2024-1298,2024-04-29,CUST-105,Brightline Media,Whiteboard Marker Set,Supplies,North,13,21.43,278.59
+ORD-2024-1299,2024-05-28,CUST-112,Ironwood Engineering,Paper Shredder Pro,Office Equipment,West,5,171.28,856.4
+ORD-2024-1300,2024-02-13,CUST-111,Meadowbrook Foods,Laser Multifunction Printer,Office Equipment,,3,398.79,1196.37
+ORD-2024-1301,2024-01-25,CUST-106,Redwood Systems,Whiteboard Marker Set,Supplies,North,16,22.85,365.6
+ORD-2024-1301,2024-01-25,CUST-106,Redwood Systems,Mechanical Keyboard,Technology,North,1,162.15,162.15
+ORD-2024-1302,2024-10-27,CUST-106,Redwood Systems,Standing Desk Frame,Furniture,North,5,577.54,2887.7
+ORD-2024-1302,2024-10-27,CUST-106,Redwood Systems,Archival Binder Pack,Supplies,North,6,33.24,199.44
+ORD-2024-1303,2024-02-15,CUST-106,Redwood Systems,"Ultrawide Monitor 34""",Technology,West,2,679.98,1359.96
+ORD-2024-1303,2024-02-15,CUST-106,Redwood Systems,Conference Table 8ft,Furniture,West,5,856.1,4280.5
+ORD-2024-1304,2024-04-02,CUST-102,Harborview Logistics,Laser Multifunction Printer,Office Equipment,South,1,400.62,400.62
+ORD-2024-1305,2024-09-21,CUST-125,Crescent Hospitality,Standing Desk Frame,Furniture,West,5,561.61,2808.05
+ORD-2024-1306,2024-02-12,CUST-115,Meridian Health Partners,Noise-Canceling Headset,Technology,North,4,249.84,999.36
+ORD-2024-1306,2024-02-12,CUST-115,Meridian Health Partners,Mechanical Keyboard,Technology,North,3,164.01,492.03
+ORD-2024-1307,2024-12-31,CUST-116,Lakeshore Publishing,Laser Multifunction Printer,Office Equipment,East,2,387.01,774.02
+ORD-2024-1308,2024-07-11,CUST-119,Beacon Financial,Noise-Canceling Headset,Technology,West,3,259.07,777.21
+ORD-2024-1308,2024-07-11,CUST-119,Beacon Financial,Mechanical Keyboard,Technology,West,4,155.79,623.16
+ORD-2024-1309,2024-01-30,CUST-107,Alder & Sons Hardware,Modular Bookcase,Furniture,South,2,331.07,662.14
+ORD-2024-1310,2024-09-04,CUST-118,Silverpine Studio,"Ultrawide Monitor 34""",Technology,West,5,684.03,3420.15
+ORD-2024-1310,2024-09-04,CUST-118,Silverpine Studio,Archival Binder Pack,Supplies,West,14,33.19,464.66
+ORD-2024-1311,2024-11-21,CUST-101,Northwind Trading Co.,Smart Conference Cam,Office Equipment,West,1,500.1,500.1
+ORD-2024-1312,2024-10-25,CUST-116,Lakeshore Publishing,"Ultrawide Monitor 34""",Technology,North,2,663.38,1326.76
+ORD-2024-1312,2024-10-25,CUST-116,Lakeshore Publishing,Archival Binder Pack,Supplies,North,4,33.48,133.92
+ORD-2024-1313,2024-04-26,CUST-119,Beacon Financial,USB-C Docking Station,Technology,South,1,181.4,181.4
+ORD-2024-1313,2024-04-26,CUST-119,Beacon Financial,Whiteboard Marker Set,Supplies,South,8,22.32,178.56
+ORD-2024-1314,2024-12-22,CUST-103,Summit Architectural Group,Heavyweight Copy Paper,Supplies,West,5,44.04,220.2
+ORD-2024-1314,2024-12-22,CUST-103,Summit Architectural Group,Archival Binder Pack,Supplies,West,14,33.0,462.0
+ORD-2024-1315,2024-09-23,CUST-123,Clearview Optics,Ergonomic Task Chair,Furniture,West,4,440.04,1760.16
+ORD-2024-1315,2024-09-23,CUST-123,Clearview Optics,Standing Desk Frame,Furniture,West,5,589.53,2947.65
+ORD-2024-1316,2024-04-01,CUST-111,Meadowbrook Foods,Heavyweight Copy Paper,Supplies,South,3,43.92,131.76
+ORD-2024-1316,2024-04-01,CUST-111,Meadowbrook Foods,Mechanical Keyboard,Technology,South,3,163.81,491.43
+ORD-2024-1317,2024-02-21,CUST-120,Pacific Coast Freight,Mechanical Keyboard,Technology,North,2,165.86,331.72
+ORD-2024-1318,2024-07-12,CUST-105,Brightline Media,Whiteboard Marker Set,Supplies,South,2,22.22,44.44
+ORD-2024-1319,2024-11-15,CUST-107,Alder & Sons Hardware,Noise-Canceling Headset,Technology,North,2,237.49,474.98
+ORD-2024-1320,2024-02-12,CUST-111,Meadowbrook Foods,Smart Conference Cam,Office Equipment,South,1,500.19,500.19
+ORD-2024-1321,2024-08-06,CUST-108,Bluewater Consulting,Ergonomic Task Chair,Furniture,South,3,446.66,1339.98
+ORD-2024-1321,2024-08-06,CUST-108,Bluewater Consulting,Standing Desk Frame,Furniture,South,1,576.71,576.71
+ORD-2024-1322,2024-09-13,CUST-108,Bluewater Consulting,Modular Bookcase,Furniture,East,4,322.79,1291.16
+ORD-2024-1323,2024-02-21,CUST-108,Bluewater Consulting,"Ultrawide Monitor 34""",Technology,South,4,658.83,2635.32
+ORD-2024-1324,2024-10-07,CUST-127,Valley View Farms,Noise-Canceling Headset,Technology,West,2,244.45,488.9
+ORD-2024-1325,2024-10-31,CUST-103,Summit Architectural Group,"Ultrawide Monitor 34""",Technology,West,4,705.67,2822.68
+ORD-2024-1326,2024-04-29,CUST-104,Cedar Creek Clinics,Laser Multifunction Printer,Office Equipment,East,4,399.28,1597.12
+ORD-2024-1327,2024-03-02,CUST-121,Maple Street Roasters,USB-C Docking Station,Technology,East,3,194.79,584.37
+ORD-2024-1327,2024-03-02,CUST-121,Maple Street Roasters,Mechanical Keyboard,Technology,East,4,157.05,628.2
+ORD-2024-1328,2024-12-26,CUST-101,Northwind Trading Co.,Mechanical Keyboard,Technology,South,1,165.82,165.82
+ORD-2024-1329,2024-01-07,CUST-105,Brightline Media,Standing Desk Frame,Furniture,North,2,,1199.68
+ORD-2024-1330,2024-01-01,CUST-115,Meridian Health Partners,Paper Shredder Pro,Office Equipment,West,4,182.08,728.32
+ORD-2024-1330,2024-01-01,CUST-115,Meridian Health Partners,Mechanical Keyboard,Technology,West,3,162.49,487.47
+ORD-2024-1331,2024-09-29,CUST-108,Bluewater Consulting,Heavyweight Copy Paper,Supplies,North,4,47.43,189.72
+ORD-2024-1332,2024-08-07,CUST-107,Alder & Sons Hardware,"Ultrawide Monitor 34""",Technology,West,5,700.4,3502.0
+ORD-2024-1333,2024-10-25,CUST-104,Cedar Creek Clinics,Archival Binder Pack,Supplies,West,13,33.25,432.25
+ORD-2024-1334,2024-02-09,CUST-104,Cedar Creek Clinics,Paper Shredder Pro,Office Equipment,West,4,184.75,739.0
+ORD-2024-1334,2024-02-09,CUST-104,Cedar Creek Clinics,Laser Multifunction Printer,Office Equipment,West,2,404.43,808.86
+ORD-2024-1335,2024-10-27,CUST-115,Meridian Health Partners,Mechanical Keyboard,Technology,West,2,158.14,316.28
+ORD-2024-1335,2024-10-27,CUST-115,Meridian Health Partners,Whiteboard Marker Set,Supplies,West,6,23.05,138.3
+ORD-2024-1336,2024-10-04,CUST-102,Harborview Logistics,Laser Multifunction Printer,Office Equipment,North,1,412.84,412.84
+ORD-2024-1337,2024-01-03,CUST-101,Northwind Trading Co.,Archival Binder Pack,Supplies,East,11,34.66,381.26
+ORD-2024-1337,2024-01-03,CUST-101,Northwind Trading Co.,Mechanical Keyboard,Technology,East,1,161.18,161.18
+ORD-2024-1338,2024-10-08,CUST-103,Summit Architectural Group,"Ultrawide Monitor 34""",Technology,West,5,684.02,3420.1
+ORD-2024-1338,2024-10-08,CUST-103,Summit Architectural Group,Standing Desk Frame,Furniture,West,4,617.09,2468.36
+ORD-2024-1339,2024-04-01,CUST-107,Alder & Sons Hardware,Whiteboard Marker Set,Supplies,East,9,21.12,190.08
+ORD-2024-1339,2024-04-01,CUST-107,Alder & Sons Hardware,Heavyweight Copy Paper,Supplies,East,3,47.03,141.09
+ORD-2024-1340,2024-05-28,CUST-111,Meadowbrook Foods,Smart Conference Cam,Office Equipment,West,2,517.33,1034.66
+ORD-2024-1341,2024-12-01,CUST-118,Silverpine Studio,Archival Binder Pack,Supplies,South,13,34.27,445.51
+ORD-2024-1341,2024-12-01,CUST-118,Silverpine Studio,Heavyweight Copy Paper,Supplies,South,2,48.0,96.0
+ORD-2024-1342,2024-10-31,CUST-125,Crescent Hospitality,Paper Shredder Pro,Office Equipment,South,5,180.4,902.0
+ORD-2024-1343,2024-08-28,CUST-109,Oakridge Academy,USB-C Docking Station,Technology,East,5,198.44,992.2
+ORD-2024-1344,2024-09-06,CUST-108,Bluewater Consulting,Whiteboard Marker Set,Supplies,East,4,21.85,87.4
+ORD-2024-1345,2024-05-30,CUST-127,Valley View Farms,Conference Table 8ft,Furniture,West,2,883.65,1767.3
+ORD-2024-1346,2024-11-02,CUST-101,Northwind Trading Co.,Whiteboard Marker Set,Supplies,West,8,21.92,175.36
+ORD-2024-1346,2024-11-02,CUST-101,Northwind Trading Co.,Laser Multifunction Printer,Office Equipment,West,1,413.51,413.51
+ORD-2024-1347,2024-02-16,CUST-113,Solstice Design Lab,Archival Binder Pack,Supplies,North,7,33.38,233.66
+ORD-2024-1347,2024-02-16,CUST-113,Solstice Design Lab,USB-C Docking Station,Technology,North,2,189.34,378.68
+ORD-2024-1348,2024-11-16,CUST-113,Solstice Design Lab,Whiteboard Marker Set,Supplies,East,16,21.64,346.24
+ORD-2024-1349,2024-06-13,CUST-105,Brightline Media,Paper Shredder Pro,Office Equipment,North,1,180.02,180.02
+ORD-2024-1349,2024-06-13,CUST-105,Brightline Media,Smart Conference Cam,Office Equipment,North,4,487.2,1948.8
+ORD-2024-1350,2024-02-03,CUST-104,Cedar Creek Clinics,Archival Binder Pack,Supplies,North,9,35.62,320.58
+ORD-2024-1351,2024-06-21,CUST-103,Summit Architectural Group,USB-C Docking Station,Technology,North,2,193.72,387.44
+ORD-2024-1352,2024-09-19,CUST-106,Redwood Systems,Mechanical Keyboard,Technology,West,1,156.78,156.78
+ORD-2024-1353,2024-05-12,CUST-105,Brightline Media,Mechanical Keyboard,Technology,West,2,153.62,307.24
+ORD-2024-1354,2024-01-15,CUST-108,Bluewater Consulting,"Ultrawide Monitor 34""",Technology,East,1,673.43,673.43
+ORD-2024-1355,2024-11-01,CUST-117,Granite Legal LLP,Ergonomic Task Chair,Furniture,North,5,433.95,2169.75
+ORD-2024-1355,2024-11-01,CUST-117,Granite Legal LLP,Standing Desk Frame,Furniture,North,2,599.28,1198.56
+ORD-2024-1356,2024-09-05,CUST-102,Harborview Logistics,Heavyweight Copy Paper,Supplies,West,14,47.59,666.26
+ORD-2024-1357,2024-09-12,CUST-106,Redwood Systems,Smart Conference Cam,Office Equipment,West,3,488.5,1465.5
+ORD-2024-1358,2024-11-07,CUST-117,Granite Legal LLP,Archival Binder Pack,Supplies,South,6,33.25,199.5
+ORD-2024-1359,2024-08-06,CUST-108,Bluewater Consulting,Heavyweight Copy Paper,Supplies,North,9,46.39,417.51
+ORD-2024-1360,2024-04-19,CUST-116,Lakeshore Publishing,Mechanical Keyboard,Technology,North,4,154.45,617.8
+ORD-2024-1361,2024-03-01,CUST-107,Alder & Sons Hardware,Ergonomic Task Chair,Furniture,North,1,453.86,453.86
+ORD-2024-1362,2024-05-31,CUST-118,Silverpine Studio,Ergonomic Task Chair,Furniture,North,3,464.55,1393.65
+ORD-2024-1363,2024-12-21,CUST-106,Redwood Systems,Standing Desk Frame,Furniture,  East,4,580.13,2320.52
+ORD-2024-1363,2024-12-21,CUST-106,Redwood Systems,Noise-Canceling Headset,Technology,South,2,245.85,491.7
+ORD-2024-1364,2024-04-28,CUST-103,Summit Architectural Group,Whiteboard Marker Set,Supplies,East,15,22.14,332.1
+ORD-2024-1365,2024-02-13,CUST-127,Valley View Farms,Standing Desk Frame,Furniture,East,3,580.14,1740.42
+ORD-2024-1366,2024-04-19,CUST-122,Riverbend Interiors,Laser Multifunction Printer,Office Equipment,East,4,385.23,1540.92
+ORD-2024-1367,2024-12-10,CUST-111,Meadowbrook Foods,Standing Desk Frame,Furniture,West,2,577.71,1155.42
+ORD-2024-1368,2024-01-24,CUST-101,Northwind Trading Co.,Archival Binder Pack,Supplies,South,6,34.11,204.66
+ORD-2024-1369,2024-06-07,CUST-127,Valley View Farms,Conference Table 8ft,Furniture,East,4,914.78,3659.12
+ORD-2024-1370,2024-03-28,CUST-113,Solstice Design Lab,Heavyweight Copy Paper,Supplies,South,12,43.83,525.96
+ORD-2024-1370,2024-03-28,CUST-113,Solstice Design Lab,Paper Shredder Pro,Office Equipment,South,1,183.05,183.05
+ORD-2024-1371,2024-08-29,CUST-109,Oakridge Academy,Heavyweight Copy Paper,Supplies,East,16,45.31,724.96
+ORD-2024-1371,2024-08-29,CUST-109,Oakridge Academy,"Ultrawide Monitor 34""",Technology,East,3,658.35,1975.05
+ORD-2024-1372,2024-09-08,CUST-116,Lakeshore Publishing,Modular Bookcase,Furniture,South,1,337.74,337.74
+ORD-2024-1373,2024-10-02,CUST-103,Summit Architectural Group,"Ultrawide Monitor 34""",Technology,North,1,679.38,679.38
+ORD-2024-1374,2024-03-16,CUST-110,Keystone Manufacturing,Ergonomic Task Chair,Furniture,East,2,464.09,928.18
+ORD-2024-1374,2024-03-16,CUST-110,Keystone Manufacturing,Mechanical Keyboard,Technology,East,1,161.41,161.41
+ORD-2024-1375,2024-07-29,CUST-116,Lakeshore Publishing,Whiteboard Marker Set,Supplies,North,13,22.95,298.35
+ORD-2024-1376,2024-03-13,CUST-124,Timberline Outfitters,Whiteboard Marker Set,Supplies,East,13,21.01,273.13
+ORD-2024-1376,2024-03-13,CUST-124,Timberline Outfitters,USB-C Docking Station,Technology,East,5,185.46,927.3
+ORD-2024-1377,2024-05-30,CUST-106,Redwood Systems,"Ultrawide Monitor 34""",Technology,South,3,658.29,1974.87
+ORD-2024-1378,2024-05-25,CUST-104,Cedar Creek Clinics,Whiteboard Marker Set,Supplies,North,13,21.06,273.78
+ORD-2024-1379,2024-12-15,CUST-117,Granite Legal LLP,USB-C Docking Station,Technology,South,3,188.43,565.29
+ORD-2024-1379,2024-12-15,CUST-117,Granite Legal LLP,Archival Binder Pack,Supplies,South,12,35.09,421.08
+ORD-2024-1380,2024-09-28,CUST-118,Silverpine Studio,Laser Multifunction Printer,Office Equipment,North,3,385.14,1155.42
+ORD-2024-1380,2024-09-28,CUST-118,Silverpine Studio,Mechanical Keyboard,Technology,North,2,151.6,303.2
+ORD-2024-1381,2024-12-23,CUST-108,Bluewater Consulting,Archival Binder Pack,Supplies,South,12,33.33,399.96
+ORD-2024-1382,2024-05-26,CUST-102,Harborview Logistics,Heavyweight Copy Paper,Supplies,South,8,46.95,375.6
+ORD-2024-1383,2024-04-25,CUST-130,Harborline Energy,Archival Binder Pack,Supplies,South,10,35.44,354.4
+ORD-2024-1384,2024-12-28,CUST-126,Westfield Motors,Whiteboard Marker Set,Supplies,North,13,22.32,290.16
+ORD-2024-1384,2024-12-28,CUST-126,Westfield Motors,Archival Binder Pack,Supplies,North,3,35.69,107.07
+ORD-2024-1385,2024-08-03,CUST-117,Granite Legal LLP,USB-C Docking Station,Technology,North,3,183.89,551.67
+ORD-2024-1386,2024-07-17,CUST-115,Meridian Health Partners,Standing Desk Frame,Furniture,North,2,588.35,1176.7
+ORD-2024-1386,2024-07-17,CUST-115,Meridian Health Partners,Whiteboard Marker Set,Supplies,North,4,22.29,89.16
+ORD-2024-1387,2024-03-31,CUST-128,Atlas Packaging,Heavyweight Copy Paper,Supplies,North,14,47.83,669.62
+ORD-2024-1388,2024-05-14,CUST-113,Solstice Design Lab,USB-C Docking Station,Technology,West,3,183.25,549.75
+ORD-2024-1388,2024-05-14,CUST-113,Solstice Design Lab,"Ultrawide Monitor 34""",Technology,West,3,682.36,2047.08
+ORD-2024-1389,2024-07-05,CUST-126,Westfield Motors,Mechanical Keyboard,Technology,East,4,154.44,617.76
+ORD-2024-1390,2024-02-08,CUST-105,Brightline Media,Ergonomic Task Chair,Furniture,West,5,443.61,2218.05
+ORD-2024-1391,2024-06-05,CUST-112,Ironwood Engineering,Noise-Canceling Headset,Technology,West,5,257.45,1287.25
+ORD-2024-1392,2024-06-20,CUST-112,Ironwood Engineering,USB-C Docking Station,Technology,East,4,191.24,764.96
+ORD-2024-1393,2024-05-30,CUST-107,Alder & Sons Hardware,Heavyweight Copy Paper,Supplies,North,7,46.67,326.69
+ORD-2024-1394,2024-09-09,CUST-101,Northwind Trading Co.,Modular Bookcase,Furniture,North,3,330.33,990.99
+ORD-2024-1395,2024-09-29,CUST-124,Timberline Outfitters,Laser Multifunction Printer,Office Equipment,South,3,400.63,1201.89
+ORD-2024-1396,2024-01-16,CUST-105,Brightline Media,Ergonomic Task Chair,Furniture,,2,471.43,942.86
+ORD-2024-1396,2024-01-16,CUST-105,Brightline Media,Standing Desk Frame,Furniture,West,4,617.19,2468.76
+ORD-2024-1397,2024-10-01,CUST-103,Summit Architectural Group,Archival Binder Pack,Supplies,West,8,35.69,285.52
+ORD-2024-1398,2024-05-17,CUST-107,Alder & Sons Hardware,USB-C Docking Station,Technology,East,4,185.49,741.96
+ORD-2024-1398,2024-05-17,CUST-107,Alder & Sons Hardware,Smart Conference Cam,Office Equipment,East,3,515.66,1546.98
+ORD-2024-1399,2024-01-21,CUST-101,Northwind Trading Co.,Smart Conference Cam,Office Equipment,South,5,499.46,2497.3
+ORD-2024-1399,2024-01-21,CUST-101,Northwind Trading Co.,Heavyweight Copy Paper,Supplies,South,16,46.29,740.64
+ORD-2024-1400,2024-02-26,CUST-110,Keystone Manufacturing,"Ultrawide Monitor 34""",Technology,South,2,698.99,1397.98
+ORD-2024-1401,2024-10-06,CUST-120,Pacific Coast Freight,Modular Bookcase,Furniture,West,2,328.88,657.76
+ORD-2024-1401,2024-10-06,CUST-120,Pacific Coast Freight,USB-C Docking Station,Technology,West,1,182.04,182.04
+ORD-2024-1402,2024-01-25,CUST-105,Brightline Media,Ergonomic Task Chair,Furniture,West,2,453.23,906.46
+ORD-2024-1403,2024-04-05,CUST-103,Summit Architectural Group,Mechanical Keyboard,Technology,North,1,154.74,154.74
+ORD-2024-1404,2024-04-26,CUST-126,Westfield Motors,Noise-Canceling Headset,Technology,West,4,248.62,994.48
+ORD-2024-1405,2024-02-04,CUST-101,Northwind Trading Co.,Modular Bookcase,Furniture,East,3,314.95,944.85
+ORD-2024-1406,2024-01-30,CUST-108,Bluewater Consulting,Laser Multifunction Printer,Office Equipment,North,3,413.45,1240.35
+ORD-2024-1406,2024-01-30,CUST-108,Bluewater Consulting,Conference Table 8ft,Furniture,North,3,854.94,2564.82
+ORD-2024-1407,2024-02-08,CUST-105,Brightline Media,Mechanical Keyboard,Technology,North,3,159.26,477.78
+ORD-2024-1408,2024-04-03,CUST-114,Cascade Retail Group,Ergonomic Task Chair,Furniture,West,1,441.05,441.05
+ORD-2024-1408,2024-04-03,CUST-114,Cascade Retail Group,Noise-Canceling Headset,Technology,West,4,251.32,1005.28
+ORD-2024-1409,2024-12-28,CUST-126,Westfield Motors,Ergonomic Task Chair,Furniture,North,1,427.56,427.56
+ORD-2024-1409,2024-12-28,CUST-126,Westfield Motors,Standing Desk Frame,Furniture,North,5,614.9,3074.5
+ORD-2024-1410,2024-05-03,CUST-115,Meridian Health Partners,"Ultrawide Monitor 34""",Technology,South,3,706.66,2119.98
+ORD-2024-1411,2024-01-21,CUST-103,Summit Architectural Group,Conference Table 8ft,Furniture,East,1,885.34,885.34
+ORD-2024-1412,2024-10-28,CUST-103,Summit Architectural Group,USB-C Docking Station,Technology,North,4,187.44,749.76
+ORD-2024-1413,2024-03-11,CUST-107,Alder & Sons Hardware,Ergonomic Task Chair,Furniture,West,1,433.13,433.13
+ORD-2024-1414,2024-10-29,CUST-112,Ironwood Engineering,"Ultrawide Monitor 34""",Technology,West,3,710.9,2132.7
+ORD-2024-1415,2024-03-26,CUST-105,Brightline Media,"Ultrawide Monitor 34""",Technology,North,3,653.98,1961.94
+ORD-2024-1416,2024-11-13,CUST-102,Harborview Logistics,USB-C Docking Station,Technology,North,1,191.73,191.73
+ORD-2024-1417,2024-11-09,CUST-109,Oakridge Academy,Noise-Canceling Headset,Technology,North,4,256.02,1024.08
+ORD-2024-1418,2024-05-08,CUST-109,Oakridge Academy,Laser Multifunction Printer,Office Equipment,West,5,412.3,2061.5
+ORD-2024-1418,2024-05-08,CUST-109,Oakridge Academy,Mechanical Keyboard,Technology,West,3,165.85,497.55
+ORD-2024-1419,2024-04-30,CUST-105,Brightline Media,Ergonomic Task Chair,Furniture,North,5,465.57,2327.85
+ORD-2024-1420,2024-09-29,CUST-112,Ironwood Engineering,Conference Table 8ft,Furniture,North,5,917.07,4585.35
+ORD-2024-1421,2024-04-18,CUST-102,Harborview Logistics,Standing Desk Frame,Furniture,West,2,601.48,1202.96
+ORD-2024-1421,2024-04-18,CUST-102,Harborview Logistics,Mechanical Keyboard,Technology,West,5,164.61,823.05
+ORD-2024-1422,2024-05-29,CUST-130,Harborline Energy,Laser Multifunction Printer,Office Equipment,North,2,384.48,768.96
+ORD-2024-1423,2024-12-30,CUST-125,Crescent Hospitality,Archival Binder Pack,Supplies,South,10,33.02,330.2
+ORD-2024-1423,2024-12-30,CUST-125,Crescent Hospitality,Laser Multifunction Printer,Office Equipment,South,4,381.07,1524.28
+ORD-2024-1424,2024-02-24,CUST-101,Northwind Trading Co.,USB-C Docking Station,Technology,North,1,184.37,184.37
+ORD-2024-1424,2024-02-24,CUST-101,Northwind Trading Co.,Paper Shredder Pro,Office Equipment,North,4,171.65,686.6
+ORD-2024-1425,2024-10-17,CUST-127,Valley View Farms,Laser Multifunction Printer,Office Equipment,North,2,416.33,832.66
+ORD-2024-1426,2024-01-24,CUST-104,Cedar Creek Clinics,Heavyweight Copy Paper,Supplies,North,10,45.39,453.9
+ORD-2024-1427,2024-10-16,CUST-102,Harborview Logistics,Mechanical Keyboard,Technology,West,3,152.09,456.27
+ORD-2024-1427,2024-10-16,CUST-102,Harborview Logistics,Archival Binder Pack,Supplies,West,15,35.61,534.15
+ORD-2024-1428,2024-06-26,CUST-116,Lakeshore Publishing,Smart Conference Cam,Office Equipment,North,4,492.82,1971.28
+ORD-2024-1428,2024-06-26,CUST-116,Lakeshore Publishing,Standing Desk Frame,Furniture,North,1,578.94,578.94
+ORD-2024-1429,2024-01-18,CUST-107,Alder & Sons Hardware,USB-C Docking Station,Technology,South,3,179.64,538.92
+ORD-2024-1429,2024-01-18,CUST-107,Alder & Sons Hardware,Mechanical Keyboard,Technology,South,1,166.28,166.28
+ORD-2024-1430,2024-11-09,CUST-130,Harborline Energy,Mechanical Keyboard,Technology,West,3,154.53,463.59
+ORD-2024-1430,2024-11-09,CUST-130,Harborline Energy,Modular Bookcase,Furniture,West,3,316.43,949.29
+ORD-2024-1431,2024-08-29,CUST-125,Crescent Hospitality,Mechanical Keyboard,Technology,North,1,162.39,162.39
+ORD-2024-1432,2024-04-25,CUST-109,Oakridge Academy,Archival Binder Pack,Supplies,South,7,34.85,243.95
+ORD-2024-1433,2024-05-08,CUST-102,Harborview Logistics,Noise-Canceling Headset,Technology,North,3,253.86,761.58
+ORD-2024-1434,2024-10-19,CUST-107,Alder & Sons Hardware,Laser Multifunction Printer,Office Equipment,South,2,397.9,795.8
+ORD-2024-1435,2024-02-18,CUST-107,Alder & Sons Hardware,Standing Desk Frame,Furniture,North,2,564.41,1128.82
+ORD-2024-1436,2024-07-02,CUST-116,Lakeshore Publishing,Smart Conference Cam,Office Equipment,North,3,507.66,1522.98
+ORD-2024-1437,2024-09-05,CUST-103,Summit Architectural Group,"Ultrawide Monitor 34""",Technology,North,2,711.51,1423.02
+ORD-2024-1437,2024-09-05,CUST-103,Summit Architectural Group,USB-C Docking Station,Technology,North,5,182.01,910.05
+ORD-2024-1438,2024-04-25,CUST-120,Pacific Coast Freight,Ergonomic Task Chair,Furniture,West,2,442.88,885.76
+ORD-2024-1439,2024-10-09,CUST-114,Cascade Retail Group,"Ultrawide Monitor 34""",Technology,South,5,661.56,3307.8
+ORD-2024-1440,2024-12-19,CUST-103,Summit Architectural Group,Heavyweight Copy Paper,Supplies,South,11,45.18,496.98
+ORD-2024-1441,2024-10-01,CUST-120,Pacific Coast Freight,Standing Desk Frame,Furniture,East,4,576.96,2307.84
+ORD-2024-1441,2024-10-01,CUST-120,Pacific Coast Freight,Smart Conference Cam,Office Equipment,East,3,500.75,1502.25
+ORD-2024-1442,2024-09-06,CUST-122,Riverbend Interiors,Mechanical Keyboard,Technology,West,1,162.83,162.83
+ORD-2024-1443,2024-09-06,CUST-118,Silverpine Studio,Archival Binder Pack,Supplies,West,14,33.05,462.7
+ORD-2024-1444,2024-12-19,CUST-130,Harborline Energy,USB-C Docking Station,Technology,South,1,185.56,185.56
+ORD-2024-1445,2024-06-29,CUST-104,Cedar Creek Clinics,Laser Multifunction Printer,Office Equipment,North,1,388.56,388.56
+ORD-2024-1446,2024-02-28,CUST-103,Summit Architectural Group,Heavyweight Copy Paper,Supplies,South,10,48.26,482.6
+ORD-2024-1447,2024-02-23,CUST-109,Oakridge Academy,Heavyweight Copy Paper,,West,3,45.16,135.48
+ORD-2024-1448,2024-01-20,CUST-121,Maple Street Roasters,Conference Table 8ft,Furniture,East,5,942.63,4713.15
+ORD-2024-1449,2024-10-22,CUST-113,Solstice Design Lab,Archival Binder Pack,Supplies,West,15,34.99,524.85
+ORD-2024-1450,2024-07-06,CUST-115,Meridian Health Partners,Noise-Canceling Headset,Technology,South,5,240.52,1202.6
+ORD-2024-1451,2024-05-27,CUST-110,Keystone Manufacturing,Ergonomic Task Chair,Furniture,North,3,430.63,1291.89
+ORD-2024-1452,2024-04-10,CUST-120,Pacific Coast Freight,Mechanical Keyboard,Technology,West,3,161.43,484.29
+ORD-2024-1452,2024-04-10,CUST-120,Pacific Coast Freight,Heavyweight Copy Paper,Supplies,West,4,46.94,187.76
+ORD-2024-1453,2024-04-19,CUST-109,Oakridge Academy,Laser Multifunction Printer,Office Equipment,West,2,388.84,777.68
+ORD-2024-1453,2024-04-19,CUST-109,Oakridge Academy,Ergonomic Task Chair,Furniture,West,1,430.7,430.7
+ORD-2024-1454,2024-12-24,CUST-102,Harborview Logistics,Modular Bookcase,Furniture,West,3,341.84,1025.52
+ORD-2024-1454,2024-12-24,CUST-102,Harborview Logistics,Laser Multifunction Printer,Office Equipment,West,1,402.12,402.12
+ORD-2024-1455,2024-12-22,CUST-104,Cedar Creek Clinics,"Ultrawide Monitor 34""",Technology,South,5,648.92,3244.6
+ORD-2024-1456,2024-09-22,CUST-104,Cedar Creek Clinics,Ergonomic Task Chair,Furniture,West,2,467.45,934.9
+ORD-2024-1457,2024-07-27,CUST-111,Meadowbrook Foods,USB-C Docking Station,Technology,West,5,191.71,958.55
+ORD-2024-1458,2024-05-02,CUST-117,Granite Legal LLP,Heavyweight Copy Paper,Supplies,North,15,45.52,682.8
+ORD-2024-1458,2024-05-02,CUST-117,Granite Legal LLP,Paper Shredder Pro,Office Equipment,North,3,183.09,549.27
+ORD-2024-1459,2024-01-06,CUST-114,Cascade Retail Group,Mechanical Keyboard,Technology,East,3,164.97,494.91
+ORD-2024-1460,2024-01-08,CUST-106,Redwood Systems,"Ultrawide Monitor 34""",Technology,South,4,701.54,2806.16
+ORD-2024-1460,2024-01-08,CUST-106,Redwood Systems,Standing Desk Frame,Furniture,South,3,581.0,1743.0
+ORD-2024-1461,2024-08-08,CUST-103,Summit Architectural Group,Heavyweight Copy Paper,Supplies,West,6,44.98,269.88
+ORD-2024-1462,2024-07-05,CUST-125,Crescent Hospitality,"Ultrawide Monitor 34""",Technology,West,4,690.77,2763.08
+ORD-2024-1462,2024-07-05,CUST-125,Crescent Hospitality,Laser Multifunction Printer,Office Equipment,West,4,414.38,1657.52
+ORD-2024-1463,2024-01-28,CUST-117,,Paper Shredder Pro,Office Equipment,North,2,173.36,346.72
+ORD-2024-1464,2024-12-31,CUST-104,Cedar Creek Clinics,Archival Binder Pack,Supplies,North,3,34.61,103.83
+ORD-2024-1465,2024-10-30,CUST-112,Ironwood Engineering,Heavyweight Copy Paper,Supplies,West,10,46.94,469.4
+ORD-2024-1466,2024-10-19,CUST-113,Solstice Design Lab,Paper Shredder Pro,Office Equipment,East,3,182.24,546.72
+ORD-2024-1466,2024-10-19,CUST-113,Solstice Design Lab,Standing Desk Frame,Furniture,East,3,589.87,1769.61
+ORD-2024-1467,2024-08-24,CUST-113,Solstice Design Lab,Heavyweight Copy Paper,Supplies,North,7,47.87,335.09
+ORD-2024-1467,2024-08-24,CUST-113,Solstice Design Lab,Whiteboard Marker Set,Supplies,North,11,22.87,251.57
+ORD-2024-1468,2024-11-16,CUST-125,Crescent Hospitality,Archival Binder Pack,Supplies,North,15,35.45,531.75
+ORD-2024-1469,2024-08-11,CUST-105,Brightline Media,"Ultrawide Monitor 34""",Technology,West,1,682.13,682.13
+ORD-2024-1469,2024-08-11,CUST-105,Brightline Media,Standing Desk Frame,Furniture,West,2,594.14,1188.28
+ORD-2024-1470,2024-08-26,CUST-105,Brightline Media,Noise-Canceling Headset,Technology,South,5,244.43,1222.15
+ORD-2024-1471,2024-01-14,CUST-101,Northwind Trading Co.,Whiteboard Marker Set,Supplies,South,9,22.44,201.96
+ORD-2024-1472,2024-11-26,CUST-118,Silverpine Studio,Heavyweight Copy Paper,SUPPLIES ,North,14,47.46,664.44
+ORD-2024-1472,2024-11-26,CUST-118,Silverpine Studio,Archival Binder Pack,Supplies,North,11,34.39,378.29
+ORD-2024-1473,2024-04-23,CUST-129,Evergreen Biotech,"Ultrawide Monitor 34""",Technology,South,2,672.68,1345.36
+ORD-2024-1473,2024-04-23,CUST-129,Evergreen Biotech,Heavyweight Copy Paper,Supplies,South,11,47.36,520.96
+ORD-2024-1474,2024-07-20,CUST-111,Meadowbrook Foods,Modular Bookcase,Furniture,West,3,341.62,1024.86
+ORD-2024-1475,2024-04-02,CUST-102,Harborview Logistics,Ergonomic Task Chair,Furniture,North,2,444.64,889.28
+ORD-2024-1476,2024-07-28,CUST-109,Oakridge Academy,Ergonomic Task Chair,Furniture,South,5,439.92,2199.6
+ORD-2024-1477,2024-05-06,CUST-105,Brightline Media,Paper Shredder Pro,Office Equipment,North,2,182.09,364.18
+ORD-2024-1477,2024-05-06,CUST-105,Brightline Media,Conference Table 8ft,Furniture,North,2,929.3,1858.6
+ORD-2024-1478,2024-04-07,CUST-103,Summit Architectural Group,Paper Shredder Pro,Office Equipment,North,2,183.32,366.64
+ORD-2024-1478,2024-04-07,CUST-103,Summit Architectural Group,Mechanical Keyboard,Technology,North,4,162.44,649.76
+ORD-2024-1479,2024-10-04,CUST-102,Harborview Logistics,Mechanical Keyboard,Technology,South,5,163.41,817.05
+ORD-2024-1480,2024-02-13,CUST-115,Meridian Health Partners,Noise-Canceling Headset,Technology,East,1,259.39,259.39
+ORD-2024-1480,2024-02-13,CUST-115,Meridian Health Partners,Standing Desk Frame,Furniture,East,5,575.67,2878.35
+ORD-2024-1481,2024-02-02,CUST-102,Harborview Logistics,Heavyweight Copy Paper,Supplies,South,2,45.42,90.84
+ORD-2024-1482,2024-08-05,CUST-106,Redwood Systems,Heavyweight Copy Paper,Supplies,North,5,47.74,238.7
+ORD-2024-1482,2024-08-05,CUST-106,Redwood Systems,Laser Multifunction Printer,Office Equipment,North,1,385.23,385.23
+ORD-2024-1483,2024-12-17,CUST-126,Westfield Motors,Heavyweight Copy Paper,Supplies,North,13,48.15,625.95
+ORD-2024-1484,2024-02-12,CUST-112,Ironwood Engineering,"Ultrawide Monitor 34""",Technology,West,4,651.27,
+ORD-2024-1484,2024-02-12,CUST-112,Ironwood Engineering,Mechanical Keyboard,Technology,West,4,163.08,652.32
+ORD-2024-1485,2024-02-03,CUST-121,Maple Street Roasters,Ergonomic Task Chair,Furniture,West,3,451.56,1354.68
+ORD-2024-1486,2024-09-08,CUST-112,Ironwood Engineering,Ergonomic Task Chair,Furniture,North,3,460.1,1380.3
+ORD-2024-1487,2024-08-12,CUST-119,Beacon Financial,Whiteboard Marker Set,Supplies,North,16,22.22,355.52
+ORD-2024-1488,2024-05-24,CUST-105,Brightline Media,"Ultrawide Monitor 34""",Technology,South,5,648.18,3240.9
+ORD-2024-1489,2024-10-10,CUST-114,Cascade Retail Group,Smart Conference Cam,Office Equipment,West,4,491.36,1965.44
+ORD-2024-1490,2024-02-26,CUST-113,Solstice Design Lab,Mechanical Keyboard,Technology,North,4,153.61,614.44
+ORD-2024-1491,2024-09-13,CUST-130,Harborline Energy,Modular Bookcase,Furniture,North,1,342.42,342.42
+ORD-2024-1492,2024-07-13,CUST-118,Silverpine Studio,Heavyweight Copy Paper,Supplies,North,12,47.36,568.32
+ORD-2024-1493,2024-06-13,CUST-101,Northwind Trading Co.,Whiteboard Marker Set,Supplies,South,7,22.02,154.14
+ORD-2024-1494,2024-11-11,CUST-126,Westfield Motors,Whiteboard Marker Set,Supplies,North,5,22.09,110.45
+ORD-2024-1495,2024-07-29,CUST-102,Harborview Logistics,"Ultrawide Monitor 34""",Technology,West,4,647.43,2589.72
+ORD-2024-1496,2024-09-21,CUST-102,Harborview Logistics,Laser Multifunction Printer,Office Equipment,West,1,405.39,405.39
+ORD-2024-1496,2024-09-21,CUST-102,Harborview Logistics,Smart Conference Cam,Office Equipment,West,4,480.31,1921.24
+ORD-2024-1497,2024-05-06,CUST-105,Brightline Media,Heavyweight Copy Paper,Supplies,West,14,45.08,631.12
+ORD-2024-1498,2024-07-24,CUST-110,Keystone Manufacturing,Noise-Canceling Headset,Technology,East,1,239.81,239.81
+ORD-2024-1499,2024-04-12,CUST-116,Lakeshore Publishing,"Ultrawide Monitor 34""",Technology,East,3,661.1,1983.3
+ORD-2024-1499,2024-04-12,CUST-116,Lakeshore Publishing,Standing Desk Frame,Furniture,East,3,564.89,1694.67
+ORD-2024-1500,2024-06-10,CUST-101,Northwind Trading Co.,Whiteboard Marker Set,Supplies,West,7,21.71,151.97
+ORD-2024-1501,2024-05-03,CUST-128,Atlas Packaging,Modular Bookcase,Furniture,East,3,323.93,971.79
+ORD-2024-1502,2024-01-14,CUST-115,Meridian Health Partners,Paper Shredder Pro,Office Equipment,South,5,183.34,916.7
+ORD-2024-1503,2024-04-05,CUST-111,Meadowbrook Foods,Noise-Canceling Headset,Technology,East,2,249.67,499.34
+ORD-2024-1504,2024-01-28,CUST-105,Brightline Media,Smart Conference Cam,Office Equipment,West,4,480.93,1923.72
+ORD-2024-1504,2024-01-28,CUST-105,Brightline Media,Archival Binder Pack,Supplies,West,14,36.08,505.12
+ORD-2024-1505,2024-10-26,CUST-104,Cedar Creek Clinics,Heavyweight Copy Paper,Supplies,South,14,46.53,651.42
+ORD-2024-1506,2024-01-08,CUST-130,Harborline Energy,USB-C Docking Station,Technology,West,1,191.95,191.95
+ORD-2024-1506,2024-01-08,CUST-130,Harborline Energy,Heavyweight Copy Paper,Supplies,West,16,46.12,737.92
+ORD-2024-1507,2024-07-17,CUST-101,Northwind Trading Co.,Whiteboard Marker Set,Supplies,West,16,22.52,360.32
+ORD-2024-1508,2024-12-02,CUST-101,Northwind Trading Co.,Laser Multifunction Printer,Office Equipment,West,2,403.74,807.48
+ORD-2024-1509,2024-12-31,CUST-107,Alder & Sons Hardware,Archival Binder Pack,Supplies,South,14,32.88,460.32
+ORD-2024-1510,2024-07-11,CUST-123,Clearview Optics,"Ultrawide Monitor 34""",Technology,West,5,664.69,3323.45
+ORD-2024-1510,2024-07-11,CUST-123,Clearview Optics,Mechanical Keyboard,Technology,West,4,152.4,609.6
+ORD-2024-1511,2024-07-26,CUST-127,Valley View Farms,USB-C Docking Station,Technology,North,2,197.05,394.1
+ORD-2024-1512,2024-08-07,CUST-104,Cedar Creek Clinics,Standing Desk Frame,Furniture,South,2,568.82,1137.64
+ORD-2024-1513,2024-01-12,CUST-125,Crescent Hospitality,Modular Bookcase,Furniture,South,-1,324.96,-449.0
+ORD-2024-1514,2024-02-28,CUST-109,Oakridge Academy,Noise-Canceling Headset,Technology,East,5,247.08,1235.4
+ORD-2024-1515,2024-12-24,CUST-104,Cedar Creek Clinics,Paper Shredder Pro,Office Equipment,East,5,177.88,889.4
+ORD-2024-1516,2024-11-21,CUST-114,Cascade Retail Group,Noise-Canceling Headset,Technology,West,2,246.14,492.28
+ORD-2024-1517,2024-09-28,CUST-112,Ironwood Engineering,Ergonomic Task Chair,Furniture,West,5,461.13,2305.65
+ORD-2024-1518,2024-03-10,CUST-123,Clearview Optics,Smart Conference Cam,Office Equipment,West,3,479.28,1437.84
+ORD-2024-1519,2024-07-03,CUST-118,Silverpine Studio,Conference Table 8ft,Furniture,West,2,919.42,1838.84
+ORD-2024-1520,2024-08-05,CUST-110,Keystone Manufacturing,Noise-Canceling Headset,Technology,South,2,253.67,507.34
+ORD-2024-1521,2024-03-22,CUST-109,Oakridge Academy,Noise-Canceling Headset,Technology,West,3,258.13,774.39
+ORD-2024-1522,2024-07-29,CUST-124,Timberline Outfitters,"Ultrawide Monitor 34""",Technology,North,2,687.9,1375.8
+ORD-2024-1523,2024-10-07,CUST-112,Ironwood Engineering,"Ultrawide Monitor 34""",Technology,South,2,673.28,1346.56
+ORD-2024-1524,2024-08-01,CUST-118,Silverpine Studio,Conference Table 8ft,Furniture,North,3,918.37,2755.11
+ORD-2024-1525,2024-01-25,CUST-106,Redwood Systems,Modular Bookcase,Furniture,North,1,340.76,340.76
+ORD-2024-1526,2024-07-27,CUST-115,Meridian Health Partners,Ergonomic Task Chair,Furniture,North,2,449.7,899.4
+ORD-2024-1527,2024-09-29,CUST-111,Meadowbrook Foods,Laser Multifunction Printer,Office Equipment,East,2,407.19,814.38
+ORD-2024-1528,2024-07-22,CUST-102,Harborview Logistics,Noise-Canceling Headset,Technology,East,1,,246.92
+ORD-2024-1529,2024-03-31,CUST-106,Redwood Systems,USB-C Docking Station,Technology,North,4,195.89,783.56
+ORD-2024-1529,2024-03-31,CUST-106,Redwood Systems,Archival Binder Pack,Supplies,North,4,35.26,141.04
+ORD-2024-1530,2024-07-06,CUST-117,Granite Legal LLP,Mechanical Keyboard,Technology,North,1,158.58,158.58
+ORD-2024-1531,2024-05-17,CUST-104,Cedar Creek Clinics,Modular Bookcase,Furniture,West,5,342.66,1713.3
+ORD-2024-1532,2024-11-08,CUST-114,Cascade Retail Group,Whiteboard Marker Set,Supplies,West,9,21.29,191.61
+ORD-2024-1532,2024-11-08,CUST-114,Cascade Retail Group,Noise-Canceling Headset,Technology,West,2,257.16,514.32
+ORD-2024-1533,2024-07-31,CUST-109,Oakridge Academy,Archival Binder Pack,Supplies,East,6,34.08,204.48
+ORD-2024-1534,2024-11-19,CUST-101,Northwind Trading Co.,"Ultrawide Monitor 34""",Technology,South,1,645.8,645.8
+ORD-2024-1535,2024-09-04,CUST-130,Harborline Energy,Modular Bookcase,Furniture,South,2,332.79,665.58
+ORD-2024-1535,2024-09-04,CUST-130,Harborline Energy,Laser Multifunction Printer,Office Equipment,South,1,396.37,396.37
+ORD-2024-1536,2024-10-17,CUST-108,Bluewater Consulting,Archival Binder Pack,Supplies,North,8,35.35,282.8
+ORD-2024-1537,2024-04-16,CUST-113,Solstice Design Lab,Modular Bookcase,Furniture,South,2,343.06,686.12
+ORD-2024-1538,2024-08-12,CUST-104,Cedar Creek Clinics,Laser Multifunction Printer,Office Equipment,North,1,382.47,382.47
+ORD-2024-1539,2024-10-14,CUST-102,Harborview Logistics,Heavyweight Copy Paper,Supplies,North,12,47.82,573.84
+ORD-2024-1540,2024-03-06,CUST-115,Meridian Health Partners,Archival Binder Pack,Supplies,North,14,35.61,498.54
+ORD-2024-1540,2024-03-06,CUST-115,Meridian Health Partners,Whiteboard Marker Set,Supplies,North,15,21.34,320.1
+ORD-2024-1541,2024-01-17,CUST-108,Bluewater Consulting,Mechanical Keyboard,Technology,West,3,155.5,466.5
+ORD-2024-1542,2024-06-09,CUST-126,Westfield Motors,Modular Bookcase,Furniture,West,3,315.72,947.16
+ORD-2024-1543,2024-07-21,CUST-109,Oakridge Academy,Smart Conference Cam,Office Equipment,South,5,474.22,2371.1
+ORD-2024-1544,2024-11-22,CUST-108,Bluewater Consulting,Smart Conference Cam,Office Equipment,South,2,502.98,1005.96
+ORD-2024-1544,2024-11-22,CUST-108,Bluewater Consulting,Noise-Canceling Headset,Technology,South,5,258.19,1290.95
+ORD-2024-1545,32/01/2025,CUST-104,Cedar Creek Clinics,Mechanical Keyboard,Technology,South,4,161.51,646.04
+ORD-2024-1545,2024-12-13,CUST-104,Cedar Creek Clinics,Archival Binder Pack,Supplies,South,13,33.1,430.3
+ORD-2024-1546,2024-03-10,CUST-114,Cascade Retail Group,Archival Binder Pack,Supplies,West,12,35.35,424.2
+ORD-2024-1547,2024-09-21,CUST-130,Harborline Energy,Whiteboard Marker Set,Supplies,West,14,22.35,312.9
+ORD-2024-1548,2024-11-17,CUST-121,Maple Street Roasters,"Ultrawide Monitor 34""",Technology,East,4,649.34,2597.36
+ORD-2024-1549,2024-01-15,CUST-110,Keystone Manufacturing,Modular Bookcase,Furniture,South,5,344.92,1724.6
+ORD-2024-1550,2024-12-21,CUST-101,Northwind Trading Co.,"Ultrawide Monitor 34""",Technology,West,4,696.87,2787.48
+ORD-2024-1551,2024-10-10,CUST-104,Cedar Creek Clinics,USB-C Docking Station,Technology,West,1,194.64,194.64
+ORD-2024-1552,2024-05-07,CUST-106,Redwood Systems,Smart Conference Cam,Office Equipment,North,4,519.04,2076.16
+ORD-2024-1553,2024-11-27,CUST-125,Crescent Hospitality,Standing Desk Frame,Furniture,East,4,566.25,2265.0
+ORD-2024-1553,2024-11-27,CUST-125,Crescent Hospitality,Archival Binder Pack,Supplies,East,4,32.91,131.64
+ORD-2024-1554,2024-01-12,CUST-104,Cedar Creek Clinics,Noise-Canceling Headset,Technology,West,3,261.11,783.33
+ORD-2024-1554,2024-01-12,CUST-104,Cedar Creek Clinics,Heavyweight Copy Paper,Supplies,West,12,47.16,565.92
+ORD-2024-1555,2024-08-19,CUST-126,Westfield Motors,Archival Binder Pack,Supplies,West,6,35.48,212.88
+ORD-2024-1555,2024-08-19,CUST-126,Westfield Motors,Heavyweight Copy Paper,Supplies,West,14,47.65,667.1
+ORD-2024-1556,2024-05-09,CUST-109,Oakridge Academy,Archival Binder Pack,Supplies,South,7,34.11,238.77
+ORD-2024-1557,2024-01-11,CUST-129,Evergreen Biotech,Heavyweight Copy Paper,Supplies,North,3,47.34,142.02
+ORD-2024-1558,2024-07-25,CUST-107,Alder & Sons Hardware,Mechanical Keyboard,Technology,North,1,152.24,152.24
+ORD-2024-1559,2024-06-29,CUST-107,Alder & Sons Hardware,Noise-Canceling Headset,Technology,North,1,259.98,259.98
+ORD-2024-1560,2024-01-28,CUST-107,Alder & Sons Hardware,"Ultrawide Monitor 34""",Technology,North,1,673.84,673.84
+ORD-2024-1561,2024-11-11,CUST-122,Riverbend Interiors,Ergonomic Task Chair,Furniture,East,2,430.31,860.62
+ORD-2024-1562,2024-04-10,CUST-125,Crescent Hospitality,Standing Desk Frame,Furniture,West,1,610.94,610.94
+ORD-2024-1562,2024-04-10,CUST-125,Crescent Hospitality,Whiteboard Marker Set,Supplies,West,14,23.1,323.4
+ORD-2024-1563,2024-06-19,CUST-121,Maple Street Roasters,Paper Shredder Pro,Office Equipment,West,2,175.15,350.3
+ORD-2024-1563,2024-06-19,CUST-121,Maple Street Roasters,Whiteboard Marker Set,Supplies,West,5,22.41,112.05
+ORD-2024-1564,2024-02-26,CUST-110,Keystone Manufacturing,Heavyweight Copy Paper,Supplies,South,15,47.91,718.65
+ORD-2024-1564,2024-02-26,CUST-110,Keystone Manufacturing,Noise-Canceling Headset,Technology,South,3,255.14,765.42
+ORD-2024-1565,2024-10-03,CUST-107,Alder & Sons Hardware,Mechanical Keyboard,Technology,East,3,152.02,456.06
+ORD-2024-1566,2024-11-10,CUST-127,Valley View Farms,Smart Conference Cam,Office Equipment,South,4,501.31,2005.24
+ORD-2024-1567,2024-12-26,CUST-108,Bluewater Consulting,Archival Binder Pack,Supplies,South,8,33.84,270.72
+ORD-2024-1568,2024-01-13,CUST-121,Maple Street Roasters,Whiteboard Marker Set,Supplies,West,13,22.43,291.59
+ORD-2024-1569,2024-03-30,CUST-123,Clearview Optics,Smart Conference Cam,Office Equipment,South,5,517.86,2589.3
+ORD-2024-1570,2024-10-04,CUST-105,Brightline Media,Noise-Canceling Headset,Technology,East,5,251.69,1258.45
+ORD-2024-1571,2024-05-17,CUST-121,Maple Street Roasters,Heavyweight Copy Paper,Supplies,,12,47.29,567.48
+ORD-2024-1572,2024-10-22,CUST-122,Riverbend Interiors,Paper Shredder Pro,Office Equipment,North,5,186.38,931.9
+ORD-2024-1573,2024-09-05,CUST-109,Oakridge Academy,Paper Shredder Pro,Office Equipment,North,1,184.72,184.72
+ORD-2024-1574,2024-12-05,CUST-107,Alder & Sons Hardware,Paper Shredder Pro,Office Equipment,East,3,173.09,519.27
+ORD-2024-1574,2024-12-05,CUST-107,Alder & Sons Hardware,USB-C Docking Station,Technology,East,3,179.72,539.16
+ORD-2024-1575,2024-12-10,CUST-103,Summit Architectural Group,Noise-Canceling Headset,Technology,South,1,256.34,256.34
+ORD-2024-1576,2024-01-08,CUST-121,Maple Street Roasters,Modular Bookcase,Furniture,West,4,343.87,1375.48
+ORD-2024-1577,2024-01-12,CUST-102,Harborview Logistics,Modular Bookcase,Furniture,North,4,337.5,1350.0
+ORD-2024-1578,2024-02-28,CUST-124,Timberline Outfitters,Laser Multifunction Printer,Office Equipment,West,5,412.69,2063.45
+ORD-2024-1578,2024-02-28,CUST-124,Timberline Outfitters,Noise-Canceling Headset,Technology,West,3,246.06,738.18
+ORD-2024-1579,2024-11-30,CUST-101,Northwind Trading Co.,Heavyweight Copy Paper,Supplies,North,13,48.07,624.91
+ORD-2024-1580,2024-08-16,CUST-113,Solstice Design Lab,Heavyweight Copy Paper,Supplies,North,2,46.9,93.8
+ORD-2024-1581,2024-11-01,CUST-103,Summit Architectural Group,Laser Multifunction Printer,Office Equipment,West,4,393.6,1574.4
+ORD-2024-1581,2024-11-01,CUST-103,Summit Architectural Group,Mechanical Keyboard,Technology,West,3,166.3,498.9
+ORD-2024-1582,2024-07-23,CUST-119,Beacon Financial,Mechanical Keyboard,Technology,West,4,151.46,605.84
+ORD-2024-1582,2024-07-23,CUST-119,Beacon Financial,Noise-Canceling Headset,Technology,West,3,237.19,711.57
+ORD-2024-1583,2024-06-27,CUST-128,Atlas Packaging,Mechanical Keyboard,Technology,West,4,152.56,610.24
+ORD-2024-1584,2024-06-05,CUST-128,Atlas Packaging,Smart Conference Cam,Office Equipment,North,1,516.17,516.17
+ORD-2024-1585,2024-10-19,CUST-120,Pacific Coast Freight,Laser Multifunction Printer,Office Equipment,North,2,386.84,773.68
+ORD-2024-1585,2024-10-19,CUST-120,Pacific Coast Freight,Conference Table 8ft,Furniture,North,3,905.86,2717.58
+ORD-2025-1586,2025-05-07,CUST-125,Crescent Hospitality,Noise-Canceling Headset,Technology,East,5,260.76,1303.8
+ORD-2025-1587,2025-09-23,CUST-102,Harborview Logistics,Heavyweight Copy Paper,Supplies,South,3,46.32,138.96
+ORD-2025-1588,2025-05-23,CUST-113,Solstice Design Lab,Mechanical Keyboard,Technology,East,5,155.65,778.25
+ORD-2025-1588,2025-05-23,CUST-113,Solstice Design Lab,Archival Binder Pack,Supplies,East,8,35.56,284.48
+ORD-2025-1589,2025-05-30,CUST-102,Harborview Logistics,Noise-Canceling Headset,Technology,West,3,257.32,771.96
+ORD-2025-1590,2025-02-14,CUST-103,Summit Architectural Group,Ergonomic Task Chair,Furniture,North,1,459.41,459.41
+ORD-2025-1591,2025-10-13,CUST-106,Redwood Systems,USB-C Docking Station,Technology,West,3,189.93,569.79
+ORD-2025-1592,2025-03-19,CUST-102,Harborview Logistics,"Ultrawide Monitor 34""",Technology,West,1,686.56,686.56
+ORD-2025-1593,2025-04-05,CUST-102,Harborview Logistics,Modular Bookcase,Furniture,East,5,328.11,1640.55
+ORD-2025-1594,2025-06-12,CUST-115,Meridian Health Partners,Ergonomic Task Chair,Furniture,West,1,442.42,442.42
+ORD-2025-1595,2025-01-24,CUST-126,Westfield Motors,Heavyweight Copy Paper,Supplies,West,10,43.98,439.8
+ORD-2025-1595,2025-01-24,CUST-126,Westfield Motors,"Ultrawide Monitor 34""",Technology,West,5,705.9,3529.5
+ORD-2025-1596,2025-10-12,CUST-106,Redwood Systems,Whiteboard Marker Set,Supplies,South,7,22.34,156.38
+ORD-2025-1597,2025-08-20,CUST-103,Summit Architectural Group,Mechanical Keyboard,Technology,West,4,162.94,651.76
+ORD-2025-1597,2025-08-20,CUST-103,Summit Architectural Group,Standing Desk Frame,Furniture,West,4,594.06,2376.24
+ORD-2025-1598,2025-11-27,CUST-102,Harborview Logistics,"Ultrawide Monitor 34""",Technology,West,1,707.35,707.35
+ORD-2025-1598,2025-11-27,CUST-102,Harborview Logistics,Mechanical Keyboard,Technology,West,2,164.51,329.02
+ORD-2025-1599,2025-07-24,CUST-106,Redwood Systems,Paper Shredder Pro,Office Equipment,South,3,172.72,518.16
+ORD-2025-1600,2025-11-16,CUST-128,Atlas Packaging,Mechanical Keyboard,Technology,West,5,165.88,829.4
+ORD-2025-1601,2025-03-13,CUST-118,Silverpine Studio,Standing Desk Frame,Furniture,West,4,580.94,2323.76
+ORD-2025-1602,2025-10-12,CUST-115,Meridian Health Partners,Mechanical Keyboard,Technology,South,4,158.63,634.52
+ORD-2025-1602,2025-10-12,CUST-115,Meridian Health Partners,Smart Conference Cam,Office Equipment,South,4,491.11,1964.44
+ORD-2025-1603,2025-12-18,CUST-125,Crescent Hospitality,Paper Shredder Pro,Office Equipment,North,4,174.42,697.68
+ORD-2025-1604,2025-06-25,CUST-105,Brightline Media,"Ultrawide Monitor 34""",Technology,South,5,711.5,3557.5
+ORD-2025-1604,2025-06-25,CUST-105,Brightline Media,Ergonomic Task Chair,Furniture,South,2,463.29,926.58
+ORD-2025-1605,2025-02-04,CUST-126,Westfield Motors,Archival Binder Pack,Supplies,West,3,32.88,98.64
+ORD-2025-1606,2025-12-01,CUST-107,Alder & Sons Hardware,Noise-Canceling Headset,Technology,North,2,243.53,487.06
+ORD-2025-1607,2025-04-23,CUST-104,Cedar Creek Clinics,"Ultrawide Monitor 34""",Technology,South,2,710.57,1421.14
+ORD-2025-1608,2025-10-10,CUST-130,Harborline Energy,Conference Table 8ft,Furniture,West,1,923.35,923.35
+ORD-2025-1608,2025-10-10,CUST-130,Harborline Energy,Noise-Canceling Headset,Technology,West,2,244.38,488.76
+ORD-2025-1609,2025-02-10,CUST-109,Oakridge Academy,USB-C Docking Station,Technology,East,3,181.54,544.62
+ORD-2025-1610,2025-07-13,CUST-104,Cedar Creek Clinics,Noise-Canceling Headset,Technology,West,4,255.38,1021.52
+ORD-2025-1611,2025-06-29,CUST-116,Lakeshore Publishing,Noise-Canceling Headset,Technology,North,4,258.62,1034.48
+ORD-2025-1612,2025-05-02,CUST-103,Summit Architectural Group,Modular Bookcase,Furniture,North,4,332.67,1330.68
+ORD-2025-1613,2025-11-02,CUST-102,Harborview Logistics,Ergonomic Task Chair,Furniture,North,1,458.44,458.44
+ORD-2025-1614,2025-05-13,CUST-112,Ironwood Engineering,Heavyweight Copy Paper,Supplies,North,9,45.57,410.13
+ORD-2025-1615,2025-07-30,CUST-121,Maple Street Roasters,Mechanical Keyboard,Technology,East,5,163.42,817.1
+ORD-2025-1616,2025-06-23,CUST-117,Granite Legal LLP,Modular Bookcase,Furniture,West,1,337.41,337.41
+ORD-2025-1617,2025-07-03,CUST-106,Redwood Systems,Ergonomic Task Chair,Furniture,West,1,454.82,454.82
+ORD-2025-1618,2025-10-05,CUST-115,Meridian Health Partners,Heavyweight Copy Paper,Supplies,East,11,44.06,484.66
+ORD-2025-1618,2025-10-05,CUST-115,Meridian Health Partners,USB-C Docking Station,Technology,East,2,195.31,390.62
+ORD-2025-1619,2025-10-11,CUST-117,Granite Legal LLP,Ergonomic Task Chair,Furniture,North,3,453.9,1361.7
+ORD-2025-1620,2025-11-02,CUST-111,Meadowbrook Foods,Noise-Canceling Headset,Technology,East,4,258.45,1033.8
+ORD-2025-1621,2025-03-31,CUST-120,Pacific Coast Freight,Whiteboard Marker Set,Supplies,North,9,20.98,188.82
+ORD-2025-1621,2025-03-31,CUST-120,Pacific Coast Freight,Noise-Canceling Headset,Technology,North,5,244.8,1224.0
+ORD-2025-1622,2025-01-27,CUST-128,Atlas Packaging,Archival Binder Pack,Supplies,East,6,35.6,213.6
+ORD-2025-1623,2025-08-24,CUST-123,Clearview Optics,Mechanical Keyboard,Technology,South,2,163.37,326.74
+ORD-2025-1624,2025-03-05,CUST-101,Northwind Trading Co.,Noise-Canceling Headset,Technology,North,5,241.6,1208.0
+ORD-2025-1625,2025-10-26,CUST-123,Clearview Optics,Mechanical Keyboard,Technology,North,3,159.34,478.02
+ORD-2025-1626,2025-11-16,CUST-113,Solstice Design Lab,Standing Desk Frame,Furniture,South,5,572.99,2864.95
+ORD-2025-1627,2025-12-29,CUST-126,Westfield Motors,Ergonomic Task Chair,,South,5,451.32,2256.6
+ORD-2025-1628,2025-04-29,CUST-104,Cedar Creek Clinics,Laser Multifunction Printer,Office Equipment,West,4,412.16,1648.64
+ORD-2025-1628,2025-04-29,CUST-104,Cedar Creek Clinics,"Ultrawide Monitor 34""",Technology,West,2,645.48,1290.96
+ORD-2025-1629,2025-04-07,CUST-129,Evergreen Biotech,Ergonomic Task Chair,Furniture,North,5,452.03,2260.15
+ORD-2025-1630,2025-02-02,CUST-102,Harborview Logistics,Whiteboard Marker Set,Supplies,North,16,21.78,348.48
+ORD-2025-1631,2025-11-23,CUST-116,Lakeshore Publishing,Whiteboard Marker Set,Supplies,West,13,22.84,296.92
+ORD-2025-1632,2025-04-24,CUST-102,Harborview Logistics,Smart Conference Cam,Office Equipment,North,1,509.31,509.31
+ORD-2025-1633,2025-05-13,CUST-102,Harborview Logistics,Mechanical Keyboard,Technology,South,1,155.25,155.25
+ORD-2025-1634,2025-07-22,CUST-104,Cedar Creek Clinics,Noise-Canceling Headset,Technology,West,2,250.37,500.74
+ORD-2025-1634,2025-07-22,CUST-104,Cedar Creek Clinics,Heavyweight Copy Paper,Supplies,West,9,47.13,424.17
+ORD-2025-1635,2025-07-14,CUST-129,Evergreen Biotech,Ergonomic Task Chair,Furniture,West,2,427.26,854.52
+ORD-2025-1636,2025-03-18,CUST-101,Northwind Trading Co.,USB-C Docking Station,Technology,South,3,184.99,554.97
+ORD-2025-1637,2025-03-13,CUST-112,Ironwood Engineering,Noise-Canceling Headset,Technology,West,1,239.69,239.69
+ORD-2025-1638,2025-06-02,CUST-106,Redwood Systems,Laser Multifunction Printer,Office Equipment,West,2,391.71,783.42
+ORD-2025-1638,2025-06-02,CUST-106,Redwood Systems,Noise-Canceling Headset,Technology,West,5,258.73,1293.65
+ORD-2025-1639,2025-04-20,CUST-123,Clearview Optics,"Ultrawide Monitor 34""",Technology,West,4,671.64,2686.56
+ORD-2025-1639,2025-04-20,CUST-123,Clearview Optics,Modular Bookcase,Furniture,West,1,316.68,316.68
+ORD-2025-1640,2025-10-08,CUST-103,Summit Architectural Group,Heavyweight Copy Paper,Supplies,West,10,46.38,463.8
+ORD-2025-1641,2025-09-18,CUST-104,Cedar Creek Clinics,Mechanical Keyboard,Technology,North,1,151.49,151.49
+ORD-2025-1642,2025-11-20,CUST-117,Granite Legal LLP,Modular Bookcase,Furniture,East,5,327.3,1636.5
+ORD-2025-1643,2025-12-20,CUST-123,Clearview Optics,Heavyweight Copy Paper,Supplies,South,8,44.99,359.92
+ORD-2025-1644,2025-04-27,CUST-105,Brightline Media,USB-C Docking Station,Technology,West,2,194.48,388.96
+ORD-2025-1644,2025-04-27,CUST-105,Brightline Media,Smart Conference Cam,Office Equipment,West,4,489.51,1958.04
+ORD-2025-1645,2025-09-13,CUST-106,Redwood Systems,Archival Binder Pack,Supplies,West,9,34.69,312.21
+ORD-2025-1645,2025-09-13,CUST-106,Redwood Systems,Standing Desk Frame,Furniture,West,4,569.93,2279.72
+ORD-2025-1646,2025-04-16,CUST-103,,Mechanical Keyboard,Technology,South,5,158.75,793.75
+ORD-2025-1647,2025-03-27,CUST-103,Summit Architectural Group,Archival Binder Pack,Supplies,West,14,35.69,499.66
+ORD-2025-1648,2025-06-07,CUST-105,Brightline Media,Modular Bookcase,Furniture,West,2,343.02,686.04
+ORD-2025-1648,2025-06-07,CUST-105,Brightline Media,"Ultrawide Monitor 34""",Technology,West,2,695.95,1391.9
+ORD-2025-1649,2025-12-02,CUST-110,Keystone Manufacturing,Noise-Canceling Headset,Technology,East,3,254.59,763.77
+ORD-2025-1650,2025-11-28,CUST-106,Redwood Systems,"Ultrawide Monitor 34""",Technology,West,4,703.53,2814.12
+ORD-2025-1651,2025-12-16,CUST-106,Redwood Systems,Heavyweight Copy Paper,Supplies,West,8,44.7,357.6
+ORD-2025-1652,2025-11-01,CUST-108,Bluewater Consulting,Smart Conference Cam,Office Equipment,West,1,507.87,507.87
+ORD-2025-1653,2025-03-16,CUST-105,Brightline Media,USB-C Docking Station,Technology,West,4,192.05,768.2
+ORD-2025-1654,2025-11-23,CUST-120,Pacific Coast Freight,Archival Binder Pack,Supplies,West,9,34.05,306.45
+ORD-2025-1654,2025-11-23,CUST-120,Pacific Coast Freight,Paper Shredder Pro,Office Equipment,West,4,185.11,740.44
+ORD-2025-1655,2025-05-30,CUST-113,Solstice Design Lab,Laser Multifunction Printer,Office Equipment,South,5,412.72,2063.6
+ORD-2025-1656,2025-09-01,CUST-104,Cedar Creek Clinics,Smart Conference Cam,Office Equipment,West,1,520.04,520.04
+ORD-2025-1656,2025-09-01,CUST-104,Cedar Creek Clinics,Laser Multifunction Printer,Office Equipment,West,4,382.81,1531.24
+ORD-2025-1657,2025-11-25,CUST-107,Alder & Sons Hardware,Noise-Canceling Headset,Technology,South,1,243.13,243.13
+ORD-2025-1658,2025-03-12,CUST-122,Riverbend Interiors,Heavyweight Copy Paper,Supplies,East,9,47.35,426.15
+ORD-2025-1659,2025-02-19,CUST-112,Ironwood Engineering,Noise-Canceling Headset,Technology,North,3,237.13,711.39
+ORD-2025-1660,2025-02-26,CUST-109,Oakridge Academy,Archival Binder Pack,Supplies,South,13,33.92,440.96
+ORD-2025-1661,2025-05-19,CUST-103,Summit Architectural Group,Modular Bookcase,Furniture,East,1,326.68,326.68
+ORD-2025-1662,2025-02-05,CUST-102,Harborview Logistics,Whiteboard Marker Set,Supplies,North,3,21.13,63.39
+ORD-2025-1662,2025-02-05,CUST-102,Harborview Logistics,Mechanical Keyboard,Technology,North,2,164.17,328.34
+ORD-2025-1663,2025-02-25,CUST-108,Bluewater Consulting,USB-C Docking Station,Technology,North,1,188.4,188.4
+ORD-2025-1664,2025-06-20,CUST-130,Harborline Energy,Whiteboard Marker Set,Supplies,West,16,22.13,354.08
+ORD-2025-1664,2025-06-20,CUST-130,Harborline Energy,Paper Shredder Pro,Office Equipment,West,5,176.99,884.95
+ORD-2025-1665,2025-05-27,CUST-104,Cedar Creek Clinics,Standing Desk Frame,Furniture,East,5,585.69,2928.45
+ORD-2025-1665,2025-05-27,CUST-104,Cedar Creek Clinics,Whiteboard Marker Set,Supplies,East,9,21.16,190.44
+ORD-2025-1666,2025-04-10,CUST-111,Meadowbrook Foods,USB-C Docking Station,Technology,West,3,179.86,539.58
+ORD-2025-1667,2025-07-10,CUST-125,Crescent Hospitality,Ergonomic Task Chair,Furniture,South,3,447.21,1341.63
+ORD-2025-1668,2025-08-28,CUST-102,Harborview Logistics,Smart Conference Cam,Office Equipment,North,5,487.53,2437.65
+ORD-2025-1669,2025-08-02,CUST-108,Bluewater Consulting,Whiteboard Marker Set,Supplies,East,9,21.6,194.4
+ORD-2025-1670,2025-09-10,CUST-111,Meadowbrook Foods,USB-C Docking Station,Technology,East,4,197.68,790.72
+ORD-2025-1671,2025-06-05,CUST-108,Bluewater Consulting,USB-C Docking Station,Technology,South,2,179.87,359.74
+ORD-2025-1671,2025-06-05,CUST-108,Bluewater Consulting,Laser Multifunction Printer,Office Equipment,South,2,400.19,800.38
+ORD-2025-1672,2025-10-15,CUST-110,Keystone Manufacturing,Paper Shredder Pro,Office Equipment,North,1,187.17,187.17
+ORD-2025-1672,2025-10-15,CUST-110,Keystone Manufacturing,Laser Multifunction Printer,Office Equipment,North,3,410.23,1230.69
+ORD-2025-1673,2025-11-26,CUST-107,Alder & Sons Hardware,Mechanical Keyboard,Technology,North,1,163.83,163.83
+ORD-2025-1673,2025-11-26,CUST-107,Alder & Sons Hardware,Heavyweight Copy Paper,Supplies,North,12,46.28,555.36
+ORD-2025-1674,2025-01-15,CUST-103,Summit Architectural Group,Ergonomic Task Chair,Furniture,North,1,443.85,443.85
+ORD-2025-1675,2025-07-29,CUST-117,Granite Legal LLP,"Ultrawide Monitor 34""",Technology,East,1,663.24,663.24
+ORD-2025-1676,2025-06-06,CUST-107,Alder & Sons Hardware,Whiteboard Marker Set,Supplies,East,14,21.73,304.22
+ORD-2025-1676,2025-06-06,CUST-107,Alder & Sons Hardware,Archival Binder Pack,Supplies,East,16,35.66,570.56
+ORD-2025-1677,2025-09-14,CUST-130,Harborline Energy,Noise-Canceling Headset,Technology,South,3,247.48,742.44
+ORD-2025-1678,2025-02-03,CUST-103,Summit Architectural Group,Standing Desk Frame,Furniture,South,5,607.51,3037.55
+ORD-2025-1678,2025-02-03,CUST-103,Summit Architectural Group,Mechanical Keyboard,Technology,South,3,159.8,479.4
+ORD-2025-1679,2025-08-01,CUST-110,Keystone Manufacturing,USB-C Docking Station,Technology,South,5,181.22,906.1
+ORD-2025-1680,2025-10-25,CUST-126,Westfield Motors,Ergonomic Task Chair,Furniture,North,5,444.42,2222.1
+ORD-2025-1681,2025-06-15,CUST-103,Summit Architectural Group,Mechanical Keyboard,Technology,North,3,151.05,453.15
+ORD-2025-1681,2025-06-15,CUST-103,Summit Architectural Group,Noise-Canceling Headset,Technology,North,4,261.0,1044.0
+ORD-2025-1682,2025-08-25,CUST-108,Bluewater Consulting,Standing Desk Frame,Furniture,South,4,564.24,2256.96
+ORD-2025-1682,2025-08-25,CUST-108,Bluewater Consulting,Noise-Canceling Headset,Technology,South,2,246.35,492.7
+ORD-2025-1683,2025-09-19,CUST-118,Silverpine Studio,"Ultrawide Monitor 34""",Technology,East,3,672.54,2017.62
+ORD-2025-1684,2025-01-09,CUST-104,Cedar Creek Clinics,"Ultrawide Monitor 34""",Technology,West,5,708.99,3544.95
+ORD-2025-1685,2025-04-20,CUST-109,Oakridge Academy,Conference Table 8ft,Furniture,South,2,915.94,1831.88
+ORD-2025-1686,2025-01-10,CUST-118,Silverpine Studio,USB-C Docking Station,Technology,South,4,194.12,776.48
+ORD-2025-1686,2025-01-10,CUST-118,Silverpine Studio,Ergonomic Task Chair,Furniture,South,5,444.46,2222.3
+ORD-2025-1687,2025-09-12,CUST-127,Valley View Farms,Laser Multifunction Printer,Office Equipment,West,4,388.02,1552.08
+ORD-2025-1687,2025-09-12,CUST-127,Valley View Farms,Noise-Canceling Headset,Technology,West,3,251.35,754.05
+ORD-2025-1688,2025-11-29,CUST-114,Cascade Retail Group,"Ultrawide Monitor 34""",Technology,North,5,675.37,3376.85
+ORD-2025-1689,2025-09-11,CUST-105,Brightline Media,Noise-Canceling Headset,Technology,West,3,238.04,714.12
+ORD-2025-1690,2025-01-12,CUST-103,Summit Architectural Group,standing desk frame,Furniture,West,3,602.27,1806.81
+ORD-2025-1691,2025-10-16,CUST-102,Harborview Logistics,Laser Multifunction Printer,Office Equipment,West,5,416.65,2083.25
+ORD-2025-1692,2025-03-03,CUST-108,Bluewater Consulting,Mechanical Keyboard,Technology,North,4,166.41,665.64
+ORD-2025-1692,2025-03-03,CUST-108,Bluewater Consulting,Ergonomic Task Chair,Furniture,North,1,466.09,466.09
+ORD-2025-1693,2025-10-19,CUST-125,Crescent Hospitality,Standing Desk Frame,Furniture,North,2,571.08,1142.16
+ORD-2025-1694,2025-02-13,CUST-108,Bluewater Consulting,Whiteboard Marker Set,Supplies,North,5,22.93,114.65
+ORD-2025-1695,2025-10-23,CUST-104,Cedar Creek Clinics,Whiteboard Marker Set,Supplies,East,5,22.39,111.95
+ORD-2025-1696,2025-04-20,CUST-111,Meadowbrook Foods,Standing Desk Frame,Furniture,West,4,601.26,2405.04
+ORD-2025-1696,2025-04-20,CUST-111,Meadowbrook Foods,Mechanical Keyboard,Technology,West,1,160.31,160.31
+ORD-2025-1697,2025-12-18,CUST-123,Clearview Optics,Mechanical Keyboard,Technology,East,1,151.29,151.29
+ORD-2025-1698,2025-11-01,CUST-115,Meridian Health Partners,"Ultrawide Monitor 34""",Technology,West,1,658.74,658.74
+ORD-2025-1699,2025-12-26,CUST-116,Lakeshore Publishing,"Ultrawide Monitor 34""",Technology,South,3,680.5,2041.5
+ORD-2025-1700,2025-03-01,CUST-103,Summit Architectural Group,Mechanical Keyboard,Technology,North,5,152.4,762.0
+ORD-2025-1701,2025-11-02,CUST-103,Summit Architectural Group,Laser Multifunction Printer,Office Equipment,North,4,,1585.6
+ORD-2025-1702,2025-07-14,CUST-126,Westfield Motors,Whiteboard Marker Set,Supplies,East,15,21.96,329.4
+ORD-2025-1703,2025-02-16,CUST-106,Redwood Systems,Whiteboard Marker Set,Supplies,North,16,21.45,343.2
+ORD-2025-1704,2025-04-28,CUST-110,Keystone Manufacturing,Laser Multifunction Printer,Office Equipment,West,1,404.09,404.09
+ORD-2025-1705,2025-10-17,CUST-103,Summit Architectural Group,Mechanical Keyboard,Technology,East,1,156.31,156.31
+ORD-2025-1705,2025-10-17,CUST-103,Summit Architectural Group,Noise-Canceling Headset,Technology,East,4,236.87,947.48
+ORD-2025-1706,2025-04-03,CUST-123,Clearview Optics,Noise-Canceling Headset,Technology,East,4,251.03,1004.12
+ORD-2025-1707,2025-10-01,CUST-111,Meadowbrook Foods,Mechanical Keyboard,Technology,West,4,152.63,610.52
+ORD-2025-1708,2025-12-04,CUST-109,Oakridge Academy,Noise-Canceling Headset,Technology,East,4,246.88,987.52
+ORD-2025-1708,2025-12-04,CUST-109,Oakridge Academy,Modular Bookcase,Furniture,East,3,329.76,989.28
+ORD-2025-1709,2025-12-24,CUST-101,Northwind Trading Co.,Ergonomic Task Chair,Furniture,West,1,435.59,435.59
+ORD-2025-1710,2025-05-08,CUST-108,Bluewater Consulting,Conference Table 8ft,Furniture,South,4,903.64,3614.56
+ORD-2025-1710,2025-05-08,CUST-108,Bluewater Consulting,Smart Conference Cam,Office Equipment,South,5,494.74,2473.7
+ORD-2025-1711,2025-11-18,CUST-102,Harborview Logistics,"Ultrawide Monitor 34""",Technology,East,5,646.57,3232.85
+ORD-2025-1711,2025-11-18,CUST-102,Harborview Logistics,Mechanical Keyboard,Technology,East,5,155.26,776.3
+ORD-2025-1712,2025-10-09,CUST-111,Meadowbrook Foods,Ergonomic Task Chair,Furniture,South,1,442.3,442.3
+ORD-2025-1713,2025-01-26,CUST-107,Alder & Sons Hardware,Standing Desk Frame,Furniture,East,5,611.93,3059.65
+ORD-2025-1714,2025-11-26,CUST-116,Lakeshore Publishing,"Ultrawide Monitor 34""",Technology,North,4,673.77,2695.08
+ORD-2025-1715,2025-03-15,CUST-101,Northwind Trading Co.,Smart Conference Cam,Office Equipment,North,4,517.15,2068.6
+ORD-2025-1716,2025-08-09,CUST-108,Bluewater Consulting,Noise-Canceling Headset,Technology,North,4,247.65,990.6
+ORD-2025-1716,2025-08-09,CUST-108,Bluewater Consulting,Smart Conference Cam,Office Equipment,North,3,477.94,1433.82
+ORD-2025-1717,2025-02-24,CUST-103,Summit Architectural Group,Archival Binder Pack,Supplies,North,11,35.77,393.47
+ORD-2025-1718,2025-08-11,CUST-114,Cascade Retail Group,"Ultrawide Monitor 34""",Technology,West,3,666.19,1998.57
+ORD-2025-1719,2025-12-29,CUST-105,Brightline Media,Ergonomic Task Chair,Furniture,East,4,428.21,1712.84
+ORD-2025-1720,2025-07-15,CUST-109,Oakridge Academy,Ergonomic Task Chair,Furniture,North,5,455.44,2277.2
+ORD-2025-1721,2025-10-17,CUST-102,Harborview Logistics,Whiteboard Marker Set,Supplies,West,5,21.47,107.35
+ORD-2025-1722,2025-09-17,CUST-103,Summit Architectural Group,Ergonomic Task Chair,Furniture,North,4,452.54,1810.16
+ORD-2025-1722,2025-09-17,CUST-103,Summit Architectural Group,USB-C Docking Station,Technology,North,2,193.19,386.38
+ORD-2025-1723,2025-05-04,CUST-102,Harborview Logistics,Mechanical Keyboard,Technology,South,5,153.34,766.7
+ORD-2025-1723,2025-05-04,CUST-102,Harborview Logistics,Whiteboard Marker Set,Supplies,South,8,23.03,184.24
+ORD-2025-1724,2025-12-11,CUST-104,Cedar Creek Clinics,USB-C Docking Station,Technology,South,3,192.86,578.58
+ORD-2025-1725,2025-11-11,CUST-110,Keystone Manufacturing,"Ultrawide Monitor 34""",Technology,West,1,666.55,666.55
+ORD-2025-1726,2025-04-16,CUST-104,Cedar Creek Clinics,Archival Binder Pack,Supplies,East,6,34.74,208.44
+ORD-2025-1727,2025-09-11,CUST-104,Cedar Creek Clinics,Standing Desk Frame,Furniture,North,4,613.01,2452.04
+ORD-2025-1728,2025-01-15,CUST-129,Evergreen Biotech,Conference Table 8ft,Furniture,West,3,937.02,2811.06
+ORD-2025-1729,2025-10-13,CUST-103,Summit Architectural Group,"Ultrawide Monitor 34""",Technology,North,1,711.7,711.7
+ORD-2025-1730,2025-02-19,CUST-115,Meridian Health Partners,Paper Shredder Pro,Office Equipment,West,2,172.38,344.76
+ORD-2025-1731,2025-11-11,CUST-113,Solstice Design Lab,Conference Table 8ft,Furniture,North,5,930.35,4651.75
+ORD-2025-1732,2025-03-13,CUST-113,Solstice Design Lab,Noise-Canceling Headset,Technology,East,1,245.64,245.64
+ORD-2025-1733,2025-08-10,CUST-106,Redwood Systems,Standing Desk Frame,Furniture,North,4,613.09,2452.36
+ORD-2025-1733,2025-08-10,CUST-106,Redwood Systems,Mechanical Keyboard,Technology,North,4,162.99,651.96
+ORD-2025-1734,2025-08-01,CUST-103,Summit Architectural Group,Modular Bookcase,Furniture,South,3,321.44,964.32
+ORD-2025-1735,2025-06-18,CUST-103,Summit Architectural Group,Heavyweight Copy Paper,Supplies,South,3,46.81,140.43
+ORD-2025-1736,2025-12-12,CUST-108,Bluewater Consulting,"Ultrawide Monitor 34""",Technology,West,1,652.55,652.55
+ORD-2025-1736,2025-12-12,CUST-108,Bluewater Consulting,Archival Binder Pack,Supplies,West,10,34.93,349.3
+ORD-2025-1737,2025-11-17,CUST-103,Summit Architectural Group,"Ultrawide Monitor 34""",Technology,South,4,679.1,2716.4
+ORD-2025-1738,2025-02-22,CUST-124,Timberline Outfitters,Whiteboard Marker Set,Supplies,North,5,22.96,114.8
+ORD-2025-1739,2025-09-09,CUST-118,Silverpine Studio,"Ultrawide Monitor 34""",Technology,North,5,656.15,3280.75
+ORD-2025-1739,2025-09-09,CUST-118,Silverpine Studio,Ergonomic Task Chair,Furniture,North,1,444.07,444.07
+ORD-2025-1740,2025-01-15,CUST-111,Meadowbrook Foods,Archival Binder Pack,Supplies,West,16,32.88,526.08
+ORD-2025-1741,2025-11-14,CUST-120,Pacific Coast Freight,Whiteboard Marker Set,Supplies,South,3,21.63,64.89
+ORD-2025-1742,2025-11-04,CUST-104,Cedar Creek Clinics,Standing Desk Frame,Furniture,South,2,601.31,1202.62
+ORD-2025-1742,2025-11-04,CUST-104,Cedar Creek Clinics,Laser Multifunction Printer,Office Equipment,South,5,409.92,2049.6
+ORD-2025-1743,2025-01-02,CUST-110,Keystone Manufacturing,Conference Table 8ft,Furniture,North,4,937.36,3749.44
+ORD-2025-1744,2025-01-21,CUST-116,Lakeshore Publishing,USB-C Docking Station,Technology,North,2,187.22,374.44
+ORD-2025-1745,2025-06-21,CUST-106,Redwood Systems,Modular Bookcase,Furniture,East,3,320.37,961.11
+ORD-2025-1745,2025-06-21,CUST-106,Redwood Systems,Laser Multifunction Printer,Office Equipment,East,3,380.31,1140.93
+ORD-2025-1746,2025-12-07,CUST-105,Brightline Media,Mechanical Keyboard,Technology,West,4,161.95,647.8
+ORD-2025-1747,2025-12-21,CUST-108,Bluewater Consulting,Heavyweight Copy Paper,Supplies,West,2,45.81,91.62
+ORD-2025-1747,2025-12-21,CUST-108,Bluewater Consulting,Mechanical Keyboard,Technology,West,3,162.01,486.03
+ORD-2025-1748,2025-09-04,CUST-102,Harborview Logistics,Mechanical Keyboard,Technology,South,4,154.88,619.52
+ORD-2025-1748,2025-09-04,CUST-102,Harborview Logistics,USB-C Docking Station,Technology,South,2,197.52,395.04
+ORD-2025-1749,2025-08-03,CUST-107,Alder & Sons Hardware,Archival Binder Pack,Supplies,North,12,35.14,421.68
+ORD-2025-1749,2025-08-03,CUST-107,Alder & Sons Hardware,Standing Desk Frame,Furniture,North,4,597.34,2389.36
+ORD-2025-1750,2025-01-07,CUST-108,Bluewater Consulting,Mechanical Keyboard,Technology,North,3,158.2,474.6
+ORD-2025-1750,2025-01-07,CUST-108,Bluewater Consulting,Noise-Canceling Headset,Technology,North,3,254.24,762.72
+ORD-2025-1751,2025-12-03,CUST-101,Northwind Trading Co.,"Ultrawide Monitor 34""",Technology,North,3,711.36,2134.08
+ORD-2025-1752,2025-08-24,CUST-113,Solstice Design Lab,Laser Multifunction Printer,Office Equipment,East,5,400.47,2002.35
+ORD-2025-1753,2025-03-04,CUST-107,Alder & Sons Hardware,Smart Conference Cam,Office Equipment,,1,517.89,517.89
+ORD-2025-1754,2025-11-28,CUST-105,Brightline Media,Noise-Canceling Headset,Technology,East,1,243.8,243.8
+ORD-2025-1755,2025-01-14,CUST-124,Timberline Outfitters,Heavyweight Copy Paper,Supplies,West,8,45.45,363.6
+ORD-2025-1756,2025-08-10,CUST-104,Cedar Creek Clinics,Ergonomic Task Chair,Furniture,East,2,452.79,905.58
+ORD-2025-1757,2025-12-01,CUST-106,Redwood Systems,Paper Shredder Pro,Office Equipment,North,5,172.98,864.9
+ORD-2025-1758,2025-01-10,CUST-107,Alder & Sons Hardware,Smart Conference Cam,Office Equipment,West,3,492.06,1476.18
+ORD-2025-1759,2025-10-24,CUST-104,Cedar Creek Clinics,Noise-Canceling Headset,Technology,East,3,257.38,772.14
+ORD-2025-1759,2025-10-24,CUST-104,Cedar Creek Clinics,Modular Bookcase,Furniture,East,2,333.5,667.0
+ORD-2025-1760,2025-09-15,CUST-113,Solstice Design Lab,Laser Multifunction Printer,Office Equipment,South,5,411.2,2056.0
+ORD-2025-1761,2025-06-16,CUST-103,Summit Architectural Group,Heavyweight Copy Paper,Supplies,West,4,47.73,190.92
+ORD-2025-1761,2025-06-16,CUST-103,Summit Architectural Group,Whiteboard Marker Set,Supplies,West,13,22.94,298.22
+ORD-2025-1762,2025-03-04,CUST-102,Harborview Logistics,Archival Binder Pack,Supplies,North,10,35.86,358.6
+ORD-2025-1763,2025-01-22,CUST-103,Summit Architectural Group,Laser Multifunction Printer,Office Equipment,West,1,391.01,391.01
+ORD-2025-1764,2025-10-01,CUST-115,Meridian Health Partners,Heavyweight Copy Paper,Supplies,North,4,44.55,178.2
+ORD-2025-1764,2025-10-01,CUST-115,Meridian Health Partners,Archival Binder Pack,Supplies,North,9,33.43,300.87
+ORD-2025-1765,2025-10-12,CUST-104,Cedar Creek Clinics,Archival Binder Pack,Supplies,North,5,35.27,176.35
+ORD-2025-1765,2025-10-12,CUST-104,Cedar Creek Clinics,Noise-Canceling Headset,Technology,North,2,256.56,513.12
+ORD-2025-1766,2025-10-18,CUST-106,Redwood Systems,USB-C Docking Station,Technology,South,3,180.12,540.36
+ORD-2025-1766,2025-10-18,CUST-106,Redwood Systems,"Ultrawide Monitor 34""",Technology,South,3,666.01,1998.03
+ORD-2025-1767,2025-05-07,CUST-107,Alder & Sons Hardware,Whiteboard Marker Set,Supplies,North,10,21.34,213.4
+ORD-2025-1768,2025-02-18,CUST-106,Redwood Systems,Paper Shredder Pro,Office Equipment,West,1,176.1,176.1
+ORD-2025-1769,2025-08-29,CUST-130,Harborline Energy,Whiteboard Marker Set,Supplies,East,16,22.41,358.56
+ORD-2025-1770,2025-06-08,CUST-102,Harborview Logistics,Mechanical Keyboard,Technology,West,4,163.04,652.16
+ORD-2025-1771,2025-08-13,CUST-123,Clearview Optics,USB-C Docking Station,Technology,North,2,188.98,377.96
+ORD-2025-1772,2025-12-11,CUST-103,Summit Architectural Group,Whiteboard Marker Set,Supplies,West,12,22.26,267.12
+ORD-2025-1773,2025-06-28,CUST-113,Solstice Design Lab,USB-C Docking Station,Technology,North,2,180.75,361.5
+ORD-2025-1774,2025-10-04,CUST-108,Bluewater Consulting,"Ultrawide Monitor 34""",Technology,North,1,709.22,709.22
+ORD-2025-1774,2025-10-04,CUST-108,Bluewater Consulting,Whiteboard Marker Set,Supplies,North,6,21.06,126.36
+ORD-2025-1775,2025-03-24,CUST-127,Valley View Farms,USB-C Docking Station,Technology,West,3,186.98,560.94
+ORD-2025-1775,2025-03-24,CUST-127,Valley View Farms,Ergonomic Task Chair,Furniture,West,4,444.08,1776.32
+ORD-2025-1776,2025-05-12,CUST-103,Summit Architectural Group,Noise-Canceling Headset,Technology,South,3,259.61,778.83
+ORD-2025-1777,2025-03-19,CUST-108,Bluewater Consulting,Noise-Canceling Headset,Technology,East,3,246.97,740.91
+ORD-2025-1777,2025-03-19,CUST-108,Bluewater Consulting,Mechanical Keyboard,Technology,East,3,165.52,496.56
+ORD-2025-1778,2025-12-18,CUST-121,Maple Street Roasters,Standing Desk Frame,Furniture,South,3,611.45,1834.35
+ORD-2025-1779,2025-05-08,CUST-129,Evergreen Biotech,Heavyweight Copy Paper,Supplies,North,14,46.39,649.46
+ORD-2025-1780,2025-06-20,CUST-104,Cedar Creek Clinics,Mechanical Keyboard,Technology,West,5,165.2,826.0
+ORD-2025-1781,2025-08-08,CUST-108,Bluewater Consulting,Mechanical Keyboard,Technology,South,2,154.05,308.1
+ORD-2025-1781,2025-08-08,CUST-108,Bluewater Consulting,Archival Binder Pack,Supplies,South,2,34.8,69.6
+ORD-2025-1782,2025-01-15,CUST-103,Summit Architectural Group,Modular Bookcase,Furniture,West,5,336.99,1684.95
+ORD-2025-1783,2025-05-18,CUST-106,Redwood Systems,Ergonomic Task Chair,Furniture,East,3,457.45,1372.35
+ORD-2025-1783,2025-05-18,CUST-106,Redwood Systems,Heavyweight Copy Paper,Supplies,East,9,48.12,
+ORD-2025-1784,2025-09-11,CUST-116,Lakeshore Publishing,Modular Bookcase,Furniture,North,1,314.12,314.12
+ORD-2025-1785,2025-03-18,CUST-106,Redwood Systems,"Ultrawide Monitor 34""",Technology,South,4,653.07,2612.28
+ORD-2025-1786,2025-03-27,CUST-102,Harborview Logistics,Paper Shredder Pro,Office Equipment,West,2,183.53,367.06
+ORD-2025-1787,2025-11-05,CUST-120,Pacific Coast Freight,Ergonomic Task Chair,Furniture,West,5,463.23,2316.15
+ORD-2025-1787,2025-11-05,CUST-120,Pacific Coast Freight,Noise-Canceling Headset,Technology,West,5,238.66,1193.3
+ORD-2025-1788,2025-06-09,CUST-118,Silverpine Studio,Heavyweight Copy Paper,Supplies,North,4,45.72,182.88
+ORD-2025-1789,2025-10-10,CUST-105,Brightline Media,Ergonomic Task Chair,Furniture,East,5,456.4,2282.0
+ORD-2025-1790,2025-06-08,CUST-111,Meadowbrook Foods,Mechanical Keyboard,Technology,South,2,153.31,306.62
+ORD-2025-1790,2025-06-08,CUST-111,Meadowbrook Foods,Archival Binder Pack,Supplies,South,4,35.68,142.72
+ORD-2025-1791,2025-03-15,CUST-121,Maple Street Roasters,Heavyweight Copy Paper,Supplies,North,5,46.49,232.45
+ORD-2025-1792,2025-09-26,CUST-103,Summit Architectural Group,Noise-Canceling Headset,Technology,North,4,256.27,1025.08
+ORD-2025-1793,2025-04-15,CUST-118,Silverpine Studio,Standing Desk Frame,Furniture,North,3,618.35,1855.05
+ORD-2025-1794,2025-04-14,CUST-121,Maple Street Roasters,"Ultrawide Monitor 34""",Technology,East,4,673.9,2695.6
+ORD-2025-1795,2025-11-09,CUST-113,Solstice Design Lab,Conference Table 8ft,Furniture,East,5,882.62,4413.1
+ORD-2025-1796,2025-12-05,CUST-114,Cascade Retail Group,Heavyweight Copy Paper,Supplies,South,15,47.75,716.25
+ORD-2025-1796,2025-12-05,CUST-114,Cascade Retail Group,Whiteboard Marker Set,Supplies,South,2,20.98,41.96
+ORD-2025-1797,2025-02-26,CUST-111,Meadowbrook Foods,Standing Desk Frame,Furniture,North,5,598.39,2991.95
+ORD-2025-1798,2025-11-13,CUST-124,Timberline Outfitters,Mechanical Keyboard,Technology,South,2,162.0,324.0
+ORD-2025-1799,2025-11-02,CUST-125,Crescent Hospitality,Smart Conference Cam,Office Equipment,North,4,520.76,2083.04
+ORD-2025-1800,2025-10-31,CUST-104,Cedar Creek Clinics,Heavyweight Copy Paper,Supplies,North,7,47.05,329.35
+ORD-2025-1801,2025-11-02,CUST-109,Oakridge Academy,Heavyweight Copy Paper,Supplies,West,2,45.97,91.94
+ORD-2025-1802,2025-09-05,CUST-110,Keystone Manufacturing,USB-C Docking Station,Technology,North,4,181.2,724.8
+ORD-2025-1802,2025-09-05,CUST-110,Keystone Manufacturing,Archival Binder Pack,Supplies,North,13,34.45,447.85
+ORD-2025-1803,2025-05-17,CUST-123,Clearview Optics,Paper Shredder Pro,Office Equipment,East,3,181.62,544.86
+ORD-2025-1804,2025-03-01,CUST-106,Redwood Systems,USB-C Docking Station,Technology,West,3,180.49,541.47
+ORD-2025-1804,2025-03-01,CUST-106,Redwood Systems,Whiteboard Marker Set,Supplies,West,3,22.57,67.71
+ORD-2025-1805,2025-02-10,CUST-114,Cascade Retail Group,Noise-Canceling Headset,Technology,North,3,258.29,774.87
+ORD-2025-1805,2025-02-10,CUST-114,Cascade Retail Group,Ergonomic Task Chair,Furniture,North,1,434.81,434.81
+ORD-2025-1806,2025-01-06,CUST-115,Meridian Health Partners,Whiteboard Marker Set,Supplies,West,7,21.3,149.1
+ORD-2025-1806,2025-01-06,CUST-115,Meridian Health Partners,Heavyweight Copy Paper,Supplies,West,2,47.69,95.38
+ORD-2025-1807,2025-12-23,CUST-102,Harborview Logistics,Laser Multifunction Printer,Office Equipment,South,2,400.86,801.72
+ORD-2025-1808,2025-01-25,CUST-111,Meadowbrook Foods,Smart Conference Cam,Office Equipment,South,2,485.63,971.26
+ORD-2025-1809,2025-08-22,CUST-123,Clearview Optics,USB-C Docking Station,Technology,South,5,190.98,954.9
+ORD-2025-1810,2025-02-22,CUST-102,Harborview Logistics,Modular Bookcase,Furniture,South,4,318.44,1273.76
+ORD-2025-1811,2025-04-12,CUST-116,Lakeshore Publishing,Noise-Canceling Headset,Technology,East,3,251.35,754.05
+ORD-2025-1812,2025-03-12,CUST-111,Meadowbrook Foods,Laser Multifunction Printer,Office Equipment,South,2,390.65,781.3
+ORD-2025-1813,2025-04-01,CUST-103,Summit Architectural Group,Ergonomic Task Chair,Furniture,West,1,449.77,449.77
+ORD-2025-1813,2025-04-01,CUST-103,Summit Architectural Group,Modular Bookcase,Furniture,West,1,337.51,337.51
+ORD-2025-1814,2025-03-12,CUST-114,Cascade Retail Group,Modular Bookcase,Furniture,North,2,322.45,644.9
+ORD-2025-1814,2025-03-12,CUST-114,Cascade Retail Group,Noise-Canceling Headset,Technology,North,1,242.75,242.75
+ORD-2025-1815,2025-12-05,CUST-105,Brightline Media,Standing Desk Frame,Furniture,North,2,561.84,1123.68
+ORD-2025-1816,2025-02-15,CUST-101,Northwind Trading Co.,Noise-Canceling Headset,Technology,South,1,246.75,246.75
+ORD-2025-1817,2025-05-15,CUST-103,Summit Architectural Group,Archival Binder Pack,Supplies,West,9,34.09,306.81
+ORD-2025-1817,2025-05-15,CUST-103,Summit Architectural Group,Paper Shredder Pro,Office Equipment,West,5,175.32,876.6
+ORD-2025-1818,2025-03-26,CUST-106,Redwood Systems,Heavyweight Copy Paper,Supplies,West,7,46.93,328.51
+ORD-2025-1818,2025-03-26,CUST-106,Redwood Systems,Conference Table 8ft,Furniture,West,2,901.68,1803.36
+ORD-2025-1819,2025-11-02,CUST-130,Harborline Energy,Modular Bookcase,Furniture,East,4,318.14,1272.56
+ORD-2025-1820,2025-10-31,CUST-101,Northwind Trading Co.,Heavyweight Copy Paper,Supplies,West,5,44.32,221.6
+ORD-2025-1821,2025-02-19,CUST-104,Cedar Creek Clinics,Whiteboard Marker Set,Supplies,North,9,21.37,192.33
+ORD-2025-1822,2025-11-03,CUST-102,Harborview Logistics,USB-C Docking Station,Technology,North,2,182.96,365.92
+ORD-2025-1822,2025-11-03,CUST-102,Harborview Logistics,Ergonomic Task Chair,Furniture,North,3,453.71,1361.13
+ORD-2025-1823,2025-06-26,CUST-101,Northwind Trading Co.,Conference Table 8ft,Furniture,East,3,930.77,2792.31
+ORD-2025-1824,2025-01-07,CUST-106,Redwood Systems,"Ultrawide Monitor 34""",Technology,West,2,697.38,1394.76
+ORD-2025-1824,2025-01-07,CUST-106,Redwood Systems,Whiteboard Marker Set,Supplies,West,5,21.35,106.75
+ORD-2025-1825,2025-01-06,CUST-128,Atlas Packaging,Whiteboard Marker Set,Supplies,East,2,21.56,43.12
+ORD-2025-1826,2025-08-27,CUST-104,Cedar Creek Clinics,Standing Desk Frame,Furniture,North,2,602.05,1204.1
+ORD-2025-1826,2025-08-27,CUST-104,Cedar Creek Clinics,Archival Binder Pack,Supplies,North,11,35.94,395.34
+ORD-2025-1827,2025-04-29,CUST-102,Harborview Logistics,Standing Desk Frame,Furniture,West,5,614.88,3074.4
+ORD-2025-1827,2025-04-29,CUST-102,Harborview Logistics,Laser Multifunction Printer,Office Equipment,West,4,379.89,1519.56
+ORD-2025-1828,2025-02-24,CUST-107,Alder & Sons Hardware,Smart Conference Cam,Office Equipment,West,1,487.72,487.72
+ORD-2025-1829,2025-02-04,CUST-109,Oakridge Academy,Ergonomic Task Chair,Furniture,South,4,437.5,1750.0
+ORD-2025-1830,2025-11-20,CUST-112,Ironwood Engineering,Mechanical Keyboard,Technology,South,3,160.34,481.02
+ORD-2025-1830,2025-11-20,CUST-112,Ironwood Engineering,Whiteboard Marker Set,Supplies,South,4,23.06,92.24
+ORD-2025-1831,2025-01-25,CUST-112,Ironwood Engineering,Smart Conference Cam,Office Equipment,North,4,490.28,1961.12
+ORD-2025-1832,2025-08-08,CUST-120,Pacific Coast Freight,Noise-Canceling Headset,Technology,West,4,253.36,1013.44
+ORD-2025-1833,2025-03-10,CUST-112,Ironwood Engineering,Heavyweight Copy Paper,Supplies,West,16,44.29,708.64
+ORD-2025-1834,2025-05-10,CUST-102,Harborview Logistics,Noise-Canceling Headset,Technology,North,1,244.97,244.97
+ORD-2025-1835,2025-12-17,CUST-106,Redwood Systems,"Ultrawide Monitor 34""",Technology,North,3,657.07,1971.21
+ORD-2025-1836,2025-02-15,CUST-124,Timberline Outfitters,"Ultrawide Monitor 34""",Technology,South,3,710.05,2130.15
+ORD-2025-1837,2025-07-20,CUST-111,Meadowbrook Foods,Mechanical Keyboard,Technology,West,1,156.96,156.96
+ORD-2025-1838,2025-05-28,CUST-106,Redwood Systems,"Ultrawide Monitor 34""",Technology,North,4,669.95,2679.8
+ORD-2025-1839,2025-01-28,CUST-116,Lakeshore Publishing,Mechanical Keyboard,Technology,West,5,160.86,804.3
+ORD-2025-1840,2025-03-10,CUST-111,Meadowbrook Foods,Laser Multifunction Printer,Office Equipment,North,4,381.77,1527.08
+ORD-2025-1841,2025-01-31,CUST-103,Summit Architectural Group,Mechanical Keyboard,Technology,East,4,160.99,643.96
+ORD-2025-1842,2025-10-02,CUST-111,Meadowbrook Foods,Archival Binder Pack,Supplies,South,10,35.51,355.1
+ORD-2025-1843,2025-05-13,CUST-111,Meadowbrook Foods,USB-C Docking Station,Technology,South,5,190.08,950.4
+ORD-2025-1844,2025-10-11,CUST-111,Meadowbrook Foods,Mechanical Keyboard,Technology,North,5,159.71,798.55
+ORD-2025-1845,2025-01-03,CUST-103,Summit Architectural Group,Smart Conference Cam,Office Equipment,South,5,511.26,2556.3
+ORD-2025-1846,2025-10-26,CUST-117,Granite Legal LLP,Heavyweight Copy Paper,Supplies,East,14,47.76,668.64
+ORD-2025-1847,2025-02-16,CUST-121,Maple Street Roasters,Heavyweight Copy Paper,Supplies,West,4,44.56,178.24
+ORD-2025-1848,2025-11-30,CUST-121,Maple Street Roasters,Smart Conference Cam,Office Equipment,East,1,510.81,510.81
+ORD-2025-1849,2025-12-23,CUST-103,Summit Architectural Group,"Ultrawide Monitor 34""",Technology,West,1,699.16,699.16
+ORD-2025-1850,2025-01-17,CUST-111,Meadowbrook Foods,Laser Multifunction Printer,Office Equipment,West,5,417.88,2089.4
+ORD-2025-1851,2025-01-03,CUST-120,Pacific Coast Freight,Whiteboard Marker Set,Supplies,East,6,22.0,132.0
+ORD-2025-1852,2025-01-02,CUST-105,Brightline Media,"Ultrawide Monitor 34""",Technology,North,4,,2848.8
+ORD-2025-1852,2025-01-02,CUST-105,Brightline Media,Mechanical Keyboard,Technology,North,3,159.1,477.3
+ORD-2025-1853,2025-12-14,CUST-101,Northwind Trading Co.,Mechanical Keyboard,Technology,North,4,162.92,651.68
+ORD-2025-1854,2025-06-16,CUST-129,Evergreen Biotech,"Ultrawide Monitor 34""",Technology,North,3,656.26,1968.78
+ORD-2025-1855,2025-02-15,CUST-129,Evergreen Biotech,Standing Desk Frame,Furniture,North,4,575.84,2303.36
+ORD-2025-1855,2025-02-15,CUST-129,Evergreen Biotech,USB-C Docking Station,Technology,North,2,196.22,392.44
+ORD-2025-1856,2025-12-20,CUST-123,Clearview Optics,Noise-Canceling Headset,Technology,East,4,239.24,956.96
+ORD-2025-1856,2025-12-20,CUST-123,Clearview Optics,Heavyweight Copy Paper,Supplies,East,10,44.36,443.6
+ORD-2025-1857,2025-08-17,CUST-124,Timberline Outfitters,Archival Binder Pack,Supplies,East,8,33.8,270.4
+ORD-2025-1857,2025-08-17,CUST-124,Timberline Outfitters,Noise-Canceling Headset,Technology,East,1,254.08,254.08
+ORD-2025-1858,2025-03-28,CUST-108,Bluewater Consulting,Paper Shredder Pro,Office Equipment,North,3,173.72,521.16
+ORD-2025-1858,2025-03-28,CUST-108,Bluewater Consulting,USB-C Docking Station,Technology,North,5,190.79,953.95
+ORD-2025-1859,2025-02-19,CUST-111,Meadowbrook Foods,"Ultrawide Monitor 34""",Technology,West,5,699.37,3496.85
+ORD-2025-1859,2025-02-19,CUST-111,Meadowbrook Foods,Ergonomic Task Chair,Furniture,West,5,438.23,2191.15
+ORD-2025-1860,2025-05-14,CUST-102,Harborview Logistics,Archival Binder Pack,Supplies,West,11,34.76,382.36
+ORD-2025-1861,2025-10-16,CUST-126,Westfield Motors,Standing Desk Frame,Furniture,North,2,592.99,1185.98
+ORD-2025-1861,2025-10-16,CUST-126,Westfield Motors,"Ultrawide Monitor 34""",Technology,North,3,690.17,2070.51
+ORD-2025-1862,2025-09-30,CUST-113,Solstice Design Lab,"Ultrawide Monitor 34""",Technology,North,1,674.0,674.0
+ORD-2025-1863,2025-05-08,CUST-123,Clearview Optics,Whiteboard Marker Set,Supplies,North,7,21.34,149.38
+ORD-2025-1864,2025-01-23,CUST-110,Keystone Manufacturing,USB-C Docking Station,Technology,South,4,194.46,777.84
+ORD-2025-1865,2025-12-21,CUST-103,Summit Architectural Group,USB-C Docking Station,Technology,West,2,192.33,384.66
+ORD-2025-1866,2025-07-31,CUST-127,Valley View Farms,Archival Binder Pack,Supplies,North,6,34.09,204.54
+ORD-2025-1867,2025-10-27,CUST-108,Bluewater Consulting,Noise-Canceling Headset,Technology,South,2,247.43,494.86
+ORD-2025-1868,2025-09-03,CUST-102,Harborview Logistics,Heavyweight Copy Paper,Supplies,North,7,47.42,331.94
+ORD-2025-1869,2025-09-15,CUST-110,Keystone Manufacturing,USB-C Docking Station,Technology,South,5,192.86,964.3
+ORD-2025-1870,2025-07-27,CUST-109,Oakridge Academy,Ergonomic Task Chair,Furniture,North,4,444.14,1776.56
+ORD-2025-1871,2025-08-06,CUST-123,Clearview Optics,Heavyweight Copy Paper,Supplies,West,13,47.03,611.39
+ORD-2025-1871,2025-08-06,CUST-123,Clearview Optics,Mechanical Keyboard,Technology,West,3,165.43,496.29
+ORD-2025-1872,2025-05-29,CUST-123,Clearview Optics,Noise-Canceling Headset,Technology,North,4,241.19,964.76
+ORD-2025-1873,2025-07-30,CUST-109,Oakridge Academy,Smart Conference Cam,Office Equipment,West,5,480.72,2403.6
+ORD-2025-1873,2025-07-30,CUST-109,Oakridge Academy,"Ultrawide Monitor 34""",Technology,West,1,668.97,668.97
+ORD-2025-1874,2025-06-21,CUST-117,Granite Legal LLP,Mechanical Keyboard,Technology,East,2,160.28,320.56
+ORD-2025-1874,2025-06-21,CUST-117,Granite Legal LLP,Laser Multifunction Printer,Office Equipment,East,3,410.25,1230.75
+ORD-2025-1875,2025-04-04,CUST-103,Summit Architectural Group,Noise-Canceling Headset,Technology,North,1,252.78,252.78
+ORD-2025-1876,2025-09-23,CUST-130,Harborline Energy,Conference Table 8ft,Furniture,West,3,903.56,2710.68
+ORD-2025-1876,2025-09-23,CUST-130,Harborline Energy,Noise-Canceling Headset,Technology,West,2,245.15,490.3
+ORD-2025-1877,2025-01-09,CUST-101,Northwind Trading Co.,Noise-Canceling Headset,Technology,North,5,236.93,1184.65
+ORD-2025-1878,2025-02-20,CUST-110,Keystone Manufacturing,Ergonomic Task Chair,Furniture,North,4,438.43,1753.72
+ORD-2025-1878,2025-02-20,CUST-110,Keystone Manufacturing,Modular Bookcase,Furniture,North,1,317.72,317.72
+ORD-2025-1879,2025-10-02,CUST-104,Cedar Creek Clinics,"Ultrawide Monitor 34""",Technology,West,2,712.24,1424.48
+ORD-2025-1880,2025-09-06,CUST-111,Meadowbrook Foods,Heavyweight Copy Paper,Supplies,North,12,45.93,551.16
+ORD-2025-1881,2025-06-24,CUST-102,Harborview Logistics,Heavyweight Copy Paper,Supplies,North,7,43.75,306.25
+ORD-2025-1882,2025-03-16,CUST-117,Granite Legal LLP,Paper Shredder Pro,Office Equipment,South,4,174.09,696.36
+ORD-2025-1883,2025-07-30,CUST-125,Crescent Hospitality,Laser Multifunction Printer,Office Equipment,West,3,409.01,1227.03
+ORD-2025-1883,2025-07-30,CUST-125,Crescent Hospitality,Ergonomic Task Chair,Furniture,West,1,457.94,457.94
+ORD-2025-1884,2025-12-13,CUST-103,Summit Architectural Group,Mechanical Keyboard,Technology,South,3,151.64,454.92
+ORD-2025-1884,2025-12-13,CUST-103,Summit Architectural Group,"Ultrawide Monitor 34""",Technology,South,1,679.13,679.13
+ORD-2025-1885,2025-11-05,CUST-101,Northwind Trading Co.,Archival Binder Pack,Supplies,North,16,35.39,566.24
+ORD-2025-1886,2025-03-12,CUST-107,Alder & Sons Hardware,Noise-Canceling Headset,Technology,North,3,255.17,765.51
+ORD-2025-1887,2025-10-19,CUST-104,Cedar Creek Clinics,Laser Multifunction Printer,Office Equipment,South,2,388.09,776.18
+ORD-2025-1888,2025-09-26,CUST-110,Keystone Manufacturing,Laser Multifunction Printer,Office Equipment,North,1,412.8,412.8
+ORD-2025-1889,2025-06-14,CUST-104,Cedar Creek Clinics,Modular Bookcase,Furniture,East,5,337.29,1686.45
+ORD-2025-1890,2025-03-30,CUST-102,Harborview Logistics,Heavyweight Copy Paper,Supplies,West,11,48.01,528.11
+ORD-2025-1891,2025-04-05,CUST-106,Redwood Systems,Whiteboard Marker Set,Supplies,West,4,22.37,89.48
+ORD-2025-1891,2025-04-05,CUST-106,Redwood Systems,Heavyweight Copy Paper,Supplies,West,13,46.88,609.44
+ORD-2025-1892,2025-03-31,CUST-121,Maple Street Roasters,Archival Binder Pack,Supplies,East,10,34.38,343.8
+ORD-2025-1893,2025-04-26,CUST-115,Meridian Health Partners,Archival Binder Pack,Supplies,North,6,34.13,204.78
+ORD-2025-1894,2025-09-08,CUST-101,Northwind Trading Co.,"Ultrawide Monitor 34""",Technology,South,2,684.99,1369.98
+ORD-2025-1895,2025-09-18,CUST-114,Cascade Retail Group,Standing Desk Frame,Furniture,North,5,593.51,2967.55
+ORD-2025-1896,2025-04-11,CUST-113,Solstice Design Lab,"Ultrawide Monitor 34""",Technology,North,3,692.49,2077.47
+ORD-2025-1896,2025-04-11,CUST-113,Solstice Design Lab,Noise-Canceling Headset,Technology,North,2,246.11,492.22
+ORD-2025-1897,2025-10-21,CUST-104,Cedar Creek Clinics,Heavyweight Copy Paper,Supplies,North,6,46.37,278.22
+ORD-2025-1898,2025-02-10,CUST-113,Solstice Design Lab,Archival Binder Pack,Supplies,South,10,34.7,347.0
+ORD-2025-1898,2025-02-10,CUST-113,Solstice Design Lab,Mechanical Keyboard,Technology,South,5,162.31,811.55
+ORD-2025-1899,2025-06-15,CUST-104,Cedar Creek Clinics,Ergonomic Task Chair,Furniture,North,4,447.0,1788.0
+ORD-2025-1899,2025-06-15,CUST-104,Cedar Creek Clinics,Laser Multifunction Printer,Office Equipment,North,4,397.9,1591.6
+ORD-2025-1900,2025-08-06,CUST-102,Harborview Logistics,Ergonomic Task Chair,Furniture,North,3,469.56,1408.68
+ORD-2025-1900,2025-08-06,CUST-102,Harborview Logistics,"Ultrawide Monitor 34""",Technology,North,1,696.63,696.63
+ORD-2025-1901,2025-06-29,CUST-105,Brightline Media,Archival Binder Pack,Supplies,North,3,33.93,101.79
+ORD-2025-1902,2025-11-19,CUST-123,Clearview Optics,Mechanical Keyboard,Technology,West,3,157.28,471.84
+ORD-2025-1903,2025-12-11,CUST-117,Granite Legal LLP,Ergonomic Task Chair,Furniture,North,2,428.02,856.04
+ORD-2025-1904,2025-09-13,CUST-102,Harborview Logistics,Laser Multifunction Printer,Office Equipment,North,1,404.16,404.16
+ORD-2025-1904,2025-09-13,CUST-102,Harborview Logistics,Standing Desk Frame,Furniture,North,5,593.62,2968.1
+ORD-2025-1905,2025-11-24,CUST-101,Northwind Trading Co.,Paper Shredder Pro,Office Equipment,North,4,180.99,723.96
+ORD-2025-1906,2025-04-26,CUST-104,Cedar Creek Clinics,Mechanical Keyboard,Technology,East,5,165.57,827.85
+ORD-2025-1906,2025-04-26,CUST-104,Cedar Creek Clinics,Noise-Canceling Headset,Technology,East,2,260.83,521.66
+ORD-2025-1907,2025-09-10,CUST-130,Harborline Energy,Ergonomic Task Chair,Furniture,South,3,437.88,1313.64
+ORD-2025-1908,2025-03-10,CUST-110,Keystone Manufacturing,Smart Conference Cam,Office Equipment,South,2,508.64,1017.28
+ORD-2025-1908,2025-03-10,CUST-110,Keystone Manufacturing,Heavyweight Copy Paper,Supplies,South,7,46.89,328.23
+ORD-2025-1909,2025-02-17,CUST-112,Ironwood Engineering,Whiteboard Marker Set,Supplies,South,6,22.97,137.82
+ORD-2025-1909,2025-02-17,CUST-112,Ironwood Engineering,USB-C Docking Station,Technology,South,3,192.91,578.73
+ORD-2025-1910,2025-05-29,CUST-126,Westfield Motors,Whiteboard Marker Set,Supplies,North,6,22.48,134.88
+ORD-2025-1911,2025-11-16,CUST-102,Harborview Logistics,"Ultrawide Monitor 34""",Technology,East,5,678.99,3394.95
+ORD-2025-1911,2025-11-16,CUST-102,Harborview Logistics,Archival Binder Pack,Supplies,East,6,36.18,217.08
+ORD-2025-1912,2025-11-07,CUST-105,Brightline Media,Noise-Canceling Headset,Technology,South,5,238.47,1192.35
+ORD-2025-1913,2025-04-18,CUST-107,Alder & Sons Hardware,Ergonomic Task Chair,Furniture,North,4,438.73,1754.92
+ORD-2025-1913,2025-04-18,CUST-107,Alder & Sons Hardware,USB-C Docking Station,Technology,North,2,188.43,376.86
+ORD-2025-1914,2025-11-20,CUST-107,Alder & Sons Hardware,Paper Shredder Pro,Office Equipment,South,1,174.26,174.26
+ORD-2025-1915,2025-11-04,CUST-103,Summit Architectural Group,USB-C Docking Station,Technology,West,4,197.97,791.88
+ORD-2025-1916,2025-04-16,CUST-103,Summit Architectural Group,Noise-Canceling Headset,Technology,South,3,251.56,754.68
+ORD-2025-1917,2025-02-28,CUST-117,Granite Legal LLP,"Ultrawide Monitor 34""",Technology,South,1,653.77,653.77
+ORD-2025-1917,2025-02-28,CUST-117,Granite Legal LLP,Noise-Canceling Headset,Technology,South,3,256.8,770.4
+ORD-2025-1918,2025-10-12,CUST-102,Harborview Logistics,Mechanical Keyboard,Technology,West,2,164.48,328.96
+ORD-2025-1918,2025-10-12,CUST-102,Harborview Logistics,Heavyweight Copy Paper,Supplies,West,2,44.88,89.76
+ORD-2025-1919,2025-11-10,CUST-103,Summit Architectural Group,Modular Bookcase,Furniture,West,2,345.14,690.28
+ORD-2025-1920,2025-03-13,CUST-110,Keystone Manufacturing,Modular Bookcase,Furniture,East,3,324.04,972.12
+ORD-2025-1921,2025-11-28,CUST-119,Beacon Financial,Ergonomic Task Chair,Furniture,East,2,443.31,886.62
+ORD-2025-1922,2025-11-13,CUST-104,Cedar Creek Clinics,Ergonomic Task Chair,Furniture,North,1,455.14,455.14
+ORD-2025-1923,2025-09-14,CUST-111,Meadowbrook Foods,Conference Table 8ft,Furniture,East,5,873.31,4366.55
+ORD-2025-1924,2025-01-21,CUST-127,Valley View Farms,"Ultrawide Monitor 34""",Technology,East,2,696.71,1393.42
+ORD-2025-1924,2025-01-21,CUST-127,Valley View Farms,Heavyweight Copy Paper,Supplies,East,10,45.37,453.7
+ORD-2025-1925,2025-11-07,CUST-102,Harborview Logistics,Ergonomic Task Chair,Furniture,West,4,464.33,1857.32
+ORD-2025-1926,2025-02-12,CUST-106,Redwood Systems,Mechanical Keyboard,Technology,South,5,164.24,821.2
+ORD-2025-1927,2025-08-07,CUST-107,Alder & Sons Hardware,Laser Multifunction Printer,Office Equipment,South,1,392.73,392.73
+ORD-2025-1927,2025-08-07,CUST-107,Alder & Sons Hardware,Mechanical Keyboard,Technology,South,4,158.78,635.12
+ORD-2025-1928,2025-12-10,CUST-124,Timberline Outfitters,Whiteboard Marker Set,Supplies,North,13,21.46,278.98
+ORD-2025-1929,2025-02-04,CUST-130,Harborline Energy,Standing Desk Frame,Furniture,West,5,568.85,2844.25
+ORD-2025-1929,2025-02-04,CUST-130,Harborline Energy,USB-C Docking Station,Technology,West,3,182.95,548.85
+ORD-2025-1930,2025-05-11,CUST-104,Cedar Creek Clinics,Smart Conference Cam,Office Equipment,West,1,477.13,477.13
+ORD-2025-1931,2025-03-06,CUST-115,Meridian Health Partners,Ergonomic Task Chair,Furniture,East,2,441.31,882.62
+ORD-2025-1931,2025-03-06,CUST-115,Meridian Health Partners,Standing Desk Frame,Furniture,East,5,577.05,2885.25
+ORD-2025-1932,2025-11-19,CUST-118,Silverpine Studio,Conference Table 8ft,Furniture,West,2,874.77,1749.54
+ORD-2025-1933,2025-06-17,CUST-103,Summit Architectural Group,Heavyweight Copy Paper,Supplies,South,5,47.65,238.25
+ORD-2025-1933,2025-06-17,CUST-103,Summit Architectural Group,"Ultrawide Monitor 34""",Technology,South,1,667.32,667.32
+ORD-2025-1934,2025-02-15,CUST-122,Riverbend Interiors,Paper Shredder Pro,Office Equipment,East,1,179.41,179.41
+ORD-2025-1935,2025-08-27,CUST-122,Riverbend Interiors,Noise-Canceling Headset,Technology,South,1,255.43,255.43
+ORD-2025-1936,2025-10-10,CUST-115,Meridian Health Partners,Standing Desk Frame,Furniture,South,4,562.46,2249.84
+ORD-2025-1936,2025-10-10,CUST-115,Meridian Health Partners,Modular Bookcase,Furniture,South,4,328.79,1315.16
+ORD-2025-1937,2025-12-14,CUST-101,Northwind Trading Co.,Mechanical Keyboard,Technology,South,5,164.45,822.25
+ORD-2025-1938,2025-03-02,CUST-128,Atlas Packaging,Archival Binder Pack,Supplies,East,14,33.37,467.18
+ORD-2025-1939,2025-05-03,CUST-105,Brightline Media,Paper Shredder Pro,Office Equipment,North,3,187.02,561.06
+ORD-2025-1940,2025-04-22,CUST-101,Northwind Trading Co.,Whiteboard Marker Set,Supplies,West,5,20.92,104.6
+ORD-2025-1941,2025-04-20,CUST-104,Cedar Creek Clinics,Whiteboard Marker Set,Supplies,North,12,21.37,256.44
+ORD-2025-1942,2025-03-31,CUST-106,Redwood Systems,Archival Binder Pack,Supplies,South,3,35.2,105.6
+ORD-2025-1942,2025-03-31,CUST-106,Redwood Systems,Mechanical Keyboard,Technology,South,4,152.37,609.48
+ORD-2025-1943,2025-03-26,CUST-104,Cedar Creek Clinics,Heavyweight Copy Paper,Supplies,West,9,47.77,429.93
+ORD-2025-1943,2025-03-26,CUST-104,Cedar Creek Clinics,Paper Shredder Pro,Office Equipment,West,1,173.32,173.32
+ORD-2025-1944,2025-06-13,CUST-105,Brightline Media,Noise-Canceling Headset,Technology,East,5,253.07,1265.35
+ORD-2025-1945,2025-11-25,CUST-123,Clearview Optics,Mechanical Keyboard,Technology,North,3,154.98,464.94
+ORD-2023-1006,2023-08-07,CUST-121,Maple Street Roasters,Mechanical Keyboard,Technology,North,1,156.9,156.9
+ORD-2023-1028,2023-10-18,CUST-120,Pacific Coast Freight,Standing Desk Frame,Furniture,West,4,569.02,2276.08
+ORD-2023-1062,2023-10-01,CUST-103,Summit Architectural Group,Paper Shredder Pro,Office Equipment,East,2,180.91,361.82
+ORD-2023-1110,2023-04-05,CUST-104,Cedar Creek Clinics,"Ultrawide Monitor 34""",Technology,North,1,661.78,661.78
+ORD-2023-1167,2023-12-16,CUST-116,Lakeshore Publishing,Noise-Canceling Headset,Technology,South,4,249.08,996.32
+ORD-2023-1223,2023-12-25,CUST-107,Alder & Sons Hardware,Noise-Canceling Headset,Technology,West,2,246.48,492.96
+ORD-2024-1292,2024-07-30,CUST-104,Cedar Creek Clinics,Standing Desk Frame,Furniture,North,2,561.44,1122.88
+ORD-2024-1376,2024-03-13,CUST-124,Timberline Outfitters,USB-C Docking Station,Technology,East,5,185.46,927.3
+ORD-2024-1465,2024-10-30,CUST-112,Ironwood Engineering,Heavyweight Copy Paper,Supplies,West,10,46.94,469.4
+ORD-2024-1559,2024-06-29,CUST-107,Alder & Sons Hardware,Noise-Canceling Headset,Technology,North,1,259.98,259.98
+ORD-2025-1662,2025-02-05,CUST-102,Harborview Logistics,Mechanical Keyboard,Technology,North,2,164.17,328.34
+ORD-2025-1800,2025-10-31,CUST-104,Cedar Creek Clinics,Heavyweight Copy Paper,Supplies,North,7,47.05,329.35
+ORD-2023-1014,2023-12-03,CUST-105,Brightline Media,Modular Bookcase,Furniture,North,6,343.08,2058.48
+ORD-2023-1083,2023-09-25,CUST-111,Meadowbrook Foods,Whiteboard Marker Set,Supplies,South,6,21.66,129.96
+ORD-2024-1313,2024-04-26,CUST-119,Beacon Financial,USB-C Docking Station,Technology,South,2,181.4,362.8
+ORD-2025-1596,2025-10-12,CUST-106,Redwood Systems,Whiteboard Marker Set,Supplies,South,8,22.34,178.72
